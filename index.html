@@ -1,0 +1,815 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<title>2027 Work and Life Plan</title>
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20256%20256%22%3E%3Crect%20width%3D%22256%22%20height%3D%22256%22%20rx%3D%2256%22%20fill%3D%22%2314213d%22/%3E%3Cpath%20d%3D%22M56%200h144a56%2056%200%200%201%2056%2056v6H0v-6A56%2056%200%200%201%2056%200z%22%20fill%3D%22%23ffb703%22/%3E%3Crect%20x%3D%2270%22%20y%3D%22-10%22%20width%3D%2218%22%20height%3D%2244%22%20rx%3D%229%22%20fill%3D%22%2314213d%22/%3E%3Crect%20x%3D%22168%22%20y%3D%22-10%22%20width%3D%2218%22%20height%3D%2244%22%20rx%3D%229%22%20fill%3D%22%2314213d%22/%3E%3Crect%20x%3D%2244%22%20y%3D%22150%22%20width%3D%2234%22%20height%3D%2264%22%20rx%3D%227%22%20fill%3D%22%231fa39a%22/%3E%3Crect%20x%3D%2292%22%20y%3D%22118%22%20width%3D%2234%22%20height%3D%2296%22%20rx%3D%227%22%20fill%3D%22%231fa39a%22/%3E%3Crect%20x%3D%22140%22%20y%3D%22132%22%20width%3D%2234%22%20height%3D%2282%22%20rx%3D%227%22%20fill%3D%22%23ff6b4a%22/%3E%3Crect%20x%3D%22188%22%20y%3D%2292%22%20width%3D%2234%22%20height%3D%22122%22%20rx%3D%227%22%20fill%3D%22%231fa39a%22/%3E%3Cpath%20d%3D%22M48%20118%20L108%2086%20L156%20100%20L212%2062%22%20stroke%3D%22%23fff%22%20stroke-width%3D%2210%22%20fill%3D%22none%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22/%3E%3Ccircle%20cx%3D%22212%22%20cy%3D%2262%22%20r%3D%2212%22%20fill%3D%22%23fff%22/%3E%3C/svg%3E">
+<link rel="apple-touch-icon" href="data:image/png;base64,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">
+<meta name="theme-color" content="#14213d">
+<meta name="apple-mobile-web-app-title" content="2027 Plan">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Red+Hat+Display:wght@500;700;900&family=Red+Hat+Text:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE work, personal planner used daily
+   IDEA a timesheet ledger crossed with a training log: every hour lands in a coloured lane
+   PICTURE the year as stacked month bars (research vs other numbers) under two big rate dials
+   COLOUR ink navy ground band, teal for research, coral for other numbers, amber for goals, violet for habits
+   TYPE Red Hat Display + Red Hat Text
+   LAYOUT sticky tab bar; band with rates on top; tiles in 4 columns on laptop, 2 on phone */
+:root{color-scheme:light dark;
+--bg:light-dark(#f4f6fa,#0d1424);--card:light-dark(#ffffff,#16203a);--ink:light-dark(#14213d,#e8edf7);--mute:light-dark(#5b6478,#9aa5bd);
+--line:light-dark(#dfe4ee,#26324f);--band:light-dark(#14213d,#0a1020);--bandink:#ffffff;
+--teal:light-dark(#1a8f87,#35c2b6);--coral:light-dark(#e8553a,#ff7a5e);--amber:light-dark(#d99a00,#ffc53d);--violet:light-dark(#6b3fa0,#a77de0);
+--tealbg:light-dark(#dcf3f0,#123a3a);--coralbg:light-dark(#ffe4dc,#47231c);--amberbg:light-dark(#fff1c9,#3d3210);--violetbg:light-dark(#ece2f8,#2d2145);
+--input:light-dark(#fffbea,#1d2846)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html,body{background:var(--bg)}
+body{color:var(--ink);font:16px/1.5 "Red Hat Text",system-ui,sans-serif;overflow-x:clip;margin:0}
+h1,h2,h3,.num{font-family:"Red Hat Display",system-ui,sans-serif;letter-spacing:-.02em;margin:0}
+.wrap{max-width:1240px;margin:0 auto;padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+header.band{background:var(--band);color:var(--bandink);margin-top:calc(-1*env(safe-area-inset-top,0px));padding-top:calc(env(safe-area-inset-top,0px) + 22px);padding-bottom:18px}
+header h1{font-size:clamp(26px,4vw,40px);line-height:1.05;font-weight:900}
+header p{margin:6px 0 0;color:#b9c4dc;font-size:14px}
+.status{font-size:13px;color:#b9c4dc;margin-top:6px}
+nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:var(--band);border-top:1px solid #24345c}
+body::before{content:"";position:fixed;top:0;left:0;right:0;height:env(safe-area-inset-top,0px);background:var(--band);z-index:6}
+nav .wrap{display:flex;gap:4px;overflow-x:auto;scrollbar-width:none}
+nav button{flex:0 0 auto;background:none;border:0;color:#b9c4dc;font:600 15px "Red Hat Text",sans-serif;padding:12px 12px;border-bottom:3px solid transparent;cursor:pointer;min-height:44px}
+nav button[aria-current=true]{color:#fff;border-bottom-color:var(--amber)}
+main{padding-block:22px 60px}
+section{margin-bottom:28px}
+h2{font-size:24px;margin-bottom:12px}
+h3{font-size:18px}
+.muted{color:var(--mute);font-size:14px}
+.grid{display:grid;gap:12px;grid-template-columns:repeat(4,minmax(0,1fr))}
+@media(max-width:860px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.tile{border-radius:14px;padding:14px 16px;color:#fff;background:var(--c,#14213d)}
+.tile .l{font-size:13px;font-weight:700;opacity:.9}
+.tile .num{font-size:clamp(28px,4vw,40px);font-weight:900;line-height:1.1;margin:4px 0}
+.tile .e{font-size:12.5px;opacity:.85;line-height:1.35}
+.hero{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-top:16px}
+@media(max-width:860px){.hero{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.dial{background:#1d2c50;border-radius:14px;padding:14px 16px}
+.dial .l{font-size:13px;color:#b9c4dc;font-weight:700}
+.dial .num{font-size:clamp(34px,5vw,54px);font-weight:900;line-height:1.05;color:#fff}
+.dial .t{font-size:12.5px;color:#b9c4dc}
+.dial.ok .num{color:#7fe3d8}.dial.bad .num{color:#ff9b85}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px}
+.cards{display:grid;gap:12px;grid-template-columns:repeat(auto-fill,minmax(300px,1fr))}
+.row{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.sp{flex:1}
+.pill{display:inline-block;border-radius:99px;padding:2px 10px;font-size:12.5px;font-weight:700;white-space:nowrap}
+.p-teal{background:var(--tealbg);color:var(--teal)}.p-coral{background:var(--coralbg);color:var(--coral)}.p-amber{background:var(--amberbg);color:var(--amber)}.p-violet{background:var(--violetbg);color:var(--violet)}.p-grey{background:var(--line);color:var(--mute)}
+.p-done{background:var(--teal);color:#fff}
+input,select,textarea{font:16px "Red Hat Text",sans-serif;color:var(--ink);background:var(--input);border:1px solid var(--line);border-radius:8px;padding:7px 9px;min-height:40px;width:100%}
+input[type=number]{text-align:right}
+input.ghost{background:transparent;border-color:transparent;padding-left:0;font-weight:700;font-size:17px}
+input.ghost:focus,input.ghost:hover{border-color:var(--line);padding-left:9px}
+label.f{display:grid;gap:3px;font-size:12.5px;color:var(--mute);font-weight:600}
+.btn{font:700 15px "Red Hat Text",sans-serif;border-radius:10px;border:1px solid var(--line);background:var(--card);color:var(--ink);padding:9px 14px;min-height:44px;cursor:pointer}
+.btn.pri{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.btn.sm{min-height:36px;padding:5px 10px;font-size:14px}
+.btn.x{color:var(--coral);border-color:transparent;background:none}
+.bar{height:12px;border-radius:99px;background:var(--line);overflow:hidden;position:relative;display:flex}
+.bar>i{display:block;height:100%}
+.bar .mk{position:absolute;top:-3px;bottom:-3px;width:2px;background:var(--ink)}
+.months{display:grid;gap:8px}
+.mrow{display:grid;grid-template-columns:110px minmax(0,1fr) 120px;gap:10px;align-items:center;font-size:14px}
+.mrow .bar{height:18px;border-radius:5px}
+.mrow .v{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
+@media(max-width:600px){.mrow{grid-template-columns:72px minmax(0,1fr) 92px;font-size:13px}}
+.legend{display:flex;gap:14px;flex-wrap:wrap;font-size:13px;color:var(--mute);margin:8px 0}
+.legend i{display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:5px;vertical-align:-1px}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:14px}
+th,td{padding:8px 6px;border-bottom:1px solid var(--line);text-align:right;white-space:nowrap}
+th:first-child,td:first-child{text-align:left}
+th{font-size:12.5px;color:var(--mute)}
+.low{color:var(--coral);font-weight:700}
+.day{border-left:5px solid var(--teal)}
+.day.off{border-left-color:var(--line);opacity:.8}
+.day.hol{border-left-color:var(--coral)}
+.day.lv{border-left-color:var(--violet)}
+.day.today{box-shadow:0 0 0 2px var(--amber)}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0}
+.act{display:grid;grid-template-columns:minmax(0,1fr) 96px;gap:6px 10px;align-items:center;font-size:14px;margin-top:8px}
+.ms{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px;margin-top:10px}
+@media(max-width:420px){.ms{grid-template-columns:minmax(0,1fr)}}
+.m{display:flex;align-items:center;gap:6px;border:1px solid var(--line);border-radius:9px;padding:4px 6px}
+.m.on{background:var(--tealbg);border-color:var(--teal)}
+.m input[type=text]{border:0;background:transparent;min-height:32px;padding:2px 4px;font-size:14px}
+.tick{width:30px;height:30px;min-width:30px;border-radius:8px;border:2px solid var(--teal);background:none;color:#fff;font-weight:900;cursor:pointer;font-size:16px;line-height:1}
+.m.on .tick{background:var(--teal)}
+.hgrid{display:grid;gap:8px}
+.hrow{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:10px;align-items:center}
+.step{display:flex;align-items:center;gap:6px}
+.step button{width:40px;height:40px;border-radius:10px;border:1px solid var(--line);background:var(--card);color:var(--ink);font-size:20px;cursor:pointer}
+.step .c{width:58px;text-align:center;font:900 20px "Red Hat Display";border-radius:10px;padding:6px 0}
+.strip{display:grid;grid-template-columns:repeat(57,minmax(0,1fr));gap:2px;margin-top:6px}
+.strip i{display:block;aspect-ratio:1/1.6;border-radius:2px;background:var(--line)}
+.strip i.h{background:var(--violet)}.strip i.m2{background:var(--coralbg)}.strip i.now{outline:2px solid var(--amber)}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12px}
+@media(max-width:760px){.two{grid-template-columns:minmax(0,1fr)}}
+.fields{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.confirm{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.areas{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:12px}
+.areas button{border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:99px;padding:6px 12px;font:600 14px "Red Hat Text";cursor:pointer;min-height:36px}
+.areas button[aria-pressed=true]{background:var(--amber);border-color:var(--amber);color:#14213d}
+.slide{background:var(--card);border:1px solid var(--line);border-top:8px solid var(--amber);border-radius:16px;padding:18px clamp(16px,3vw,32px) 16px;box-shadow:0 10px 30px -18px rgba(20,33,61,.5)}
+.slidehead{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.sdate{font:700 15px "Red Hat Display";color:var(--mute)}
+.takeaway{font:900 clamp(22px,3vw,30px)/1.15 "Red Hat Display",sans-serif;margin-top:8px;min-height:48px}
+.tb{display:flex;flex-wrap:wrap;gap:6px;margin:10px 0;padding:8px;border-radius:12px;background:var(--bg);position:sticky;top:calc(env(safe-area-inset-top,0px) + 48px);z-index:3}
+@media(max-width:600px){.tb{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none}.tb button{flex:0 0 auto}}
+.tb button{min-width:40px;height:40px;padding:0 10px;border-radius:9px;border:1px solid var(--line);background:var(--card);color:var(--ink);font:700 15px "Red Hat Text";cursor:pointer}
+.tb button.sw{width:40px;padding:0;border:2px solid var(--card);box-shadow:0 0 0 1px var(--line)}
+.pad{min-height:max(52vh,360px);outline:none;font-size:18px;line-height:1.6;padding:8px 2px;overflow-wrap:anywhere}
+
+.pad:empty::before{content:attr(data-ph);color:var(--mute)}
+.pad h3{font-size:22px;margin:10px 0 4px}.pad ul,.pad ol{padding-left:1.4em;margin:6px 0}.pad p{margin:0 0 8px}
+mark{color:#14213d;border-radius:3px;padding:0 2px}mark[data-c=y]{background:#ffe066}mark[data-c=g]{background:#9be9a8}mark[data-c=p]{background:#ffb3c7}mark[data-c=b]{background:#a5d8ff}
+.slidefoot{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:12px;border-top:1px solid var(--line);padding-top:10px;margin-top:8px}
+@media(max-width:600px){.slidefoot{grid-template-columns:minmax(0,1fr)}}
+details summary{cursor:pointer;font-weight:700;padding:6px 0}
+</style>
+</head>
+<body>
+
+
+<header class="band"><div class="wrap">
+  <div class="row" style="align-items:center;gap:14px"><img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAQAAAAEACAYAAABccqhmAAAQAElEQVR4AeydB3wUVdfGz24aIZDQ0kAUKSK+9KJ0pAoCIkhHQaRJExApAmJEFAQUVBQVpQmICoKogAiCJICC2AufqAmIgKRREpKQZOebs3ExJNlkd/rMPvlltszce8r/zn12Zu7OXTuZ8G/+0IpVXp5SefDa2dHPb5kXsWvvkgrHv3ktNPmXN0PS/1xXOuvsO6VyLmwJcAg7/QSpS6Wb2whKLFL9o15e2ynRBmxDDk/el86I+xTvW7yP8b7G+9yWeeE7eR9cPiVyIO+TJuxKZAoBWDA2rPzKGdGzdiyo9A03wuxBF05P6PLPhqGtzz/ap1nyXR3+d7F2o5vSK9Spkln65vCswKhy2X5hpR02MzYIYjYeAd6XosV9ivct3sd4X+N9rk+zlK68D47vkvQO75O8b+54rtKxN2ZGzVj8GIUYL5PCERlWAJZOjuzwXkzEliOvhCVO6pqeMvLO8890a5jaiBuhcBpYAwL6E+B9s1v91Maj2iUuHNvaP+3wy2Hn3pkbuZH3Zf2jKzoCQwnAgrER1RnYt6+Hpj7SOXFvvzuS+zSrnlYpOFAoOnqsBQGDEggJEqh5zbTIgS2SBk3olLT36CthSRvmRK3ifdwoIXMcugsAA9k4N2rN16+GJT3WPfkPBtbwxvRydjuO4LmBsJifgL8fUdPqaRUHt0oczvu4Swzmj6tQVe/sdBMAQSDbmplRS3o1Sf9xUIvEYU1uTqvIoPQGAv8goCYB3sddYnBPg+yfVs6MilHTX0m2NReAF6ZQ8IYnolYnrA/OHNYucSpfVCkpSGwHASsSqHfjldCR7RKf/G11SMa6OVHLXx9NAVrnqakArHgselSvhqVTB7dMfLBapauBWicLfyBgRAK1ojJLPdAqcXyHliGXXptaeZwWMbp8aCIAC8aF1+Rx0zEd/nmjekRWkMs5nkEABP4jUDMys9Tojude2bO4wvH5Gl0fUF0AXpte5eHhbS//yuOmNhsu7P3X3HgFAoUJ2Gw26lj3Yu2Rba/8yX2ncAll16gmAHw+8+HTlfaPbHt2RWRYtr+yYcMaCFibAPcZ7jtb50fs5b6kVraqCMCySVHNWjQNTbynaWo7Pz986qvVeLBrbQLcd+5tktyB+xL3KaWyzW9HcQFYPzvqleFtU76sVzU9LL8jvAYBEJBGgPsS96lVs6o8K82C+1qKCsAH8yJ2DGmdOC60dK6idt2Hjy0g4BsEuE8Nb3PucfGUYLeSGSvWUT9eEH6od7PkbkoGB1sgAALXExBPCTp/9Gz4gevXSn+niADsXlzxx+4NU1pIDwM1QQAEPCXQo1FKm08XVfre0/L5yxV8LVsAuPN3rnuhbkHDeA8CIKAegS71UusrIQKyBOCjZ8IPo/Or18iwDALFEWAR+PCZ8P3FlSlpm2QBePfJiK09Gqc0L8kBtoMACKhH4J7GKe02xURukupBkgCsnRX1Ur87kntJdYp6IAACyhHof3tS/1WPRz9dksWitnstAG9Mu2HSkFaJE2w2shVlEOtAAAS0JcB9cXDLxNlvzoye4q1nrwRg6eTKrQa0OL/Uz47O7y1olAcBNQkE+Qu2fs2Slyx+JNKrC/J2T4OKiSH7XXUv7woNzsUnv6fQUA4ENCTAXxbqUCdjf4zYVz1167EANAoI/7xOlStlPDWMciAAAtoTaFwtvSL31YKe3b33SABWTo+a2rNRSlt3RrAeBEDAOAS4r776WOXhnkRUogDEjAsv06nepWf5QoMnBq1SJjz0quxUlLAhOwiTG1CCoRI2zISR+2q3+hdWcN8tKe4SBaBRFfq4WqUsn5u+q26V9JLYlbhdCRslOrF4ASUYKmHDbJirhWcF1Yui90uKu1gB4HuQu9ZP9clD/7o3KCAACtgoqQGtvh3tIL2Fu9S/cBf34eIsFCsAd9TI2h4oDi8UZ8Cq2wa3PE+B/g7J6QWIdYeINiQbQEUnAbSDE4OkhzJBDluTmzM3F1fZrQCsnBk9u3mtS1HFVbbytpqRmTSpy2nJKc7ofopqiDYkG0BFJwG0gxOD5IfWtS/fyBfx3RlwKwBtbrk0y10lX1k/6a7TVCPiitfp1rshjSZ0+tvreqhQNAG0Q9FcPF3b+tb0p9yVLVIAVs+IXlA7OrO0u0q+sj4ogOj5wX96la7dJtCy+38nns/Nq4oo7JYA2sEtmhI3cIFbo6+E8BE9vy64FCkAt9dMm1CwoK++b3XLJTrz0iHiTyHu3O448LaJnU/T6RcPU/0bvT9qcGcX6/MIoB3yOEh9bFotfVpRdQsJwOvToyffdgO+8ZcfVoA/0Zxep2j/rO8opk889WiURFHlspwLv36yd4Jz29zep4jL5q+L18oRYLZoB2k8G96UHsZ9u2DtQgJwe/X0mIKF8D6PQJ0qGTS+01laPeo3+vHZY86FX0/ofIZ4W14pPKpNgFmjHbyn3LjaldkFa10nAM+NrVxbVIrQgoXwHgRAwHwECkbc9Oa0iksmRt2Wf/11AlAtImehuBF3+4kQ8A8CFiRgq1rB8Uz+vK4TgEY3pXfNvxGvQQAErEWgYB+/JgAvPxo5oFZ0ZilrpYtsQAAE8hPgPs593bXumgDUiMie6VqJZxAAAXMTKC76ahUdk13brwlAzYisW10r8QwCIGBdArWjrzR0ZecUgMUTIm+uGZUZ5FqJZxAAAesS4L6+aGJEDc7QKQCVQuyjeRIBXoEFBEDA2gS4r4eX9hvJWToFILJ8Fq7+Mw0sIGABAp6k4OrzTgHA+b8nyFAGBKxDwNXn7TEx5F8D5//WaVlkAgIeEOA+z33fXvFyVGe7DT/04QEzFAEByxDgPu/s+2X8bW0tkxUSAQEfJ+BN+tz37aEhOdfGBL2pjLIgAALmJlC6VO6t9vIhObXMnQaiBwEQkEKgQpmcW+xlgx1hUiqjDgj4PAH/UKLK9xM13kLU5meizql5S5ufiBptFrcNIeIyBgVVLiQ3wl46wIEbgAzaQAjLoAQCI4jqLCXqcIao/hqiiF5EIbWJ/MrmLSG3EkXeS1R/bV6ZOi8QcR2V0/HWvL9dCLAH+Dn8va2I8iDgswTCuxO1PU5000QiuwefnVzmpkfy6kTcYyhsgX6Cnz0gwGE3VFQIBgSMSqDmXKIm20jSYb2/eLrApwo1Zhkmu9KlcgLtZQJxBGCYFkEgxiVQeTARC4Csr8zYiGrNI6oyzBB5ct8XLwLm2A0RDYIAAaMSqNCeqN4q5aKr+xpRxU7K2SMiKcbKBufY7fyjC1Iqow4I+AyBahOIbApeKrMFiNcQxpLef9z38emvdyvAv7EJ8NV7NS7esc2gKN1zhwDo3gQIwNAEIsXhPFnn/e6yE68HsAi426zRegiARqDhxqQEogeoF3hkL0VsyzECAZBDD3WtTyBUxVtlyjXXnR8EQPcmQACGJsBf5FErQDVtexizPXxcS8ICBtgHit4HsnLEc3UPO5O3xS6lZ+ve93AE4G2robxPEUhLy1At3/OJKbJtyzUAAZBLEPUtSaB8uVBa9/qzVLFCmGr5nfjjlGq2PTUMAfCUFMr5DIGO7e6gQ5+tp26dW6ua894vvlLVvifGIQCeUEIZnyAQWrYMvfr8HNq0ejFVqlhO9Zw/hwCozhgOQMAjAm1bNqHDe9dTv95dPCovt9DOz+Lor7/PyTKjRGUcAShBETZMS6B0cCl6/tlptGX9UoqoVEGTPLKuXqUZTy7VxFdJTiAAJRHCdssSuL1JXee5/tCBPTXNceqsJXT2XKKmPt05gwC4I4P1liUQFBhIz8x9hD5+7xWqUjlC0zwXv7ia3v1gl6Y+i3MGASiODrZZjkD9urfQgV1raPSDfclmU+9LPgXBXb6cTkNGzqBFogAU3CblvVJ1IABKkYQdQxMICPCnOdNG0+6tr1P1ajdIjlUQBFr/3se0Z9+XHtvYvfcQte46jHZ/ftjjOloVtGvlCH5AQC8C/7u1Bh3YuYYmjb2f/Pz8JIfx95nz1KP/eJoycxENGjGd7hk4kRYtW0V79n9Jv/95itLTM5zLH/F/Odfx4T6XGTJqJp05e16yXzUrQgDUpAvbuhLgzv7YxGH02YcrqWb1G2XFsu6d7dSy8/105NhP1+wcPvI9LX5pDQ16aDq16HQ/Vat3l3Np3nGIcx0f7nOZaxUM+MJuwJgQEgjIJlDj5qq0Z/tKmjFlBPHhv1SD5/5Jovvun0JTZy+hKxmZUs0oWk9JYxAAJWnClu4EbDYbjR81iL7YuZrq1qkpK573tn5KzTsNoQOHjsmyY+TKEAAjtw5i84pA1SpRtHPLCop5fCzxUJ9XlfMVTkq+QAOHT6PxU59xntPn22S5lxAAyzWpbyY0Ymgfitu9jpo0vE0WgF174sTz+SFkhBt1ZCXiYWUIgIegUMyYBCpHh9O2jS/SwpjJxF/rlRpl6oVLNGbSU/TA6Fl04eJlqWZUr6e0A7vSBmEPBLQiMKR/d4rbtY5aNW8ky+UXB7+mVp0foA8+2ivLjhkrQwBM0GoPDulF61cuoONff0S/HPmQ3lm1iMYM70c33hBtguiVDzG8Unna+NZztGzhDCpbNkSyA76qP2nGQur7wKOUmJwq2Y6ZK0IADNx69/XqTEf3b6LFT0+luzq2cs5Owzt/pzub0/wnJtKxA+/S4T3r6alZ46lNyybk7y/9Sy4GxnBdaH3u6eS8gadz+xbXrff2zcEvv3We6298f4e3VS1VHgJgwObkDr7vk1X02tInqNqNlYuNkL/gMm7kAPpg/VI68c0ntPrVp4kPjVkoyEJ/5cLK0ttvPEuvL5tL/Fpqavypz7fi3jt4Ep05myjVjC711HAKAVCDqkSbjRvUoY/fe8V5iC9lDLtMmdLUo2s756Hxz19toz3b36SZj45wXhm32bS78UVi+m6r8RRdh/dsoK6dWrst48mGY9/9Qq27DKVVb2/1pLhPlIEAGKCZa9W4yTkB5adbX6c7mtZTJCKbzUYN6t5CUycMo10fvEa/Ht3unO6qd4+Oss6bFQnOQyOhCk3RxRNwPLngVep231gywiw8HqavSTEIgCaYi3ZSOTqCXlr0OMV9upbUnoCyYoUw53RXb7z0pHiq8DF99O5yeuThIVSndvWig9N5rVJTdP306+/UrttwenXlJuI7+XROy3DuIQA6NEn5cqE0b/YEOrJvIw3q243sdm2bgW+Sad6sPj0xfYzzLrnv4jbTkvlTqUvHlhRcKkgHIv+55LF8Jaboys7OoeeWvkWd7hlFfHfefx7M+UqtqLXd89TKwiR2eefmQ/JjX7xLY0f0l/V1VSVT5llxhg3uRRtWLqQT331C765ZQiOH3qf5MKNSU3Qd/y2eOvcaRUteXku5ublKorKcLQiABk3Kw3P8VdWjX2xyXpQrK2PsWu1w+Tv0HdreTgtiJmk2zMg+lZiiizv7iyvWU/seD9HPx/9QG5Ul7EMAVG5GHss/su8dWhgzWbNZZ5VMKf8w4+/f7qA1BLfMnwAAEABJREFUK+bT4H53k1LDjDzyESteAxn9oLwpuv6IP0139x1H8xe/QTk5+NT3dB+AAHhKystyXTq0oP07VjvH8vkuNS+rF1mcZ5xZ8dZ7tGbDh8T3qRdZSMWVISHB1P2utvTiczOd30jc8+FK5xFN00b/k+R17oyHiUc+br6piqT6rkrMpF23B+mb7391rbLUs5rJQAAUpsufaDyWv+HN54inolLCPA9jvfrmu9SoTT+a+8xymvbE81SvRR9qd/dwenrR6/Tl0R90OddtUK+2c5hx55YVzq8p86/q9PZgmJG5HN6zniaOGSwLD0/R1b3fOCcTZuS1saBA8m/fgIKGdqDgaX0pZN4Dii5sk22zD/GCj9fhaVEBAqAQZTXG8vmclr+qenv7wfTks68Q37GWP9xfxPPcl17bQD0HTKDaTXrS6Eeeove37qbklIv5i2nyuuAw4/ZNLxcaZuTRBzWn6PImUb9alSl4Yk8Kal+f/GtWIXvZYG+qe1SWbbJt9sG+2KdHFTUsBAGQCds1ln/os7cVHcvfsTuW2nR9kPhmlTMeTCh58VIabf14L42bOp9ubdrT+aWXF5avox9/OSEzQ++rc0dvcXuD64YZ+fsOzEiJKbr6DZ0qa4ouv5rRVOqBjmQPLe19chJrsC/2aTQRgABIbFAey+cr198f3Owcy5doplA1Ppzv2udhGvbwbDrxx8lC2z1d8fW3P9OCF96kDj1G0G2396JHpi8g/j269CsZnppQrBwPM/L3HarLmI6bg9m8bTe16jKU9scd5bfSllKBFNi7pbS6CtQK7NWCKDjQY0tqF4QAeEk4/1g+X7n2srrb4vyNNZ6Gig/n+TvrbgtK2JCYlErvbN5JQ8fMopoN76Y+908hvnDGU1lLMKd5FdcUXWMfnU+XLqfJ8u/fsLp4uK/dJ3/BYPlIwL+Bcb59CQEo2EJu3qs1lp9w6gyNmTyP2nd/SJNpqHiILPbQMeeFM57KuknbATTrqRfp8wNHSNKFNDe8lFqt9BRd9qqVlApNsh0jxOAKHgLgIlHMM4/lH96zQdGx/PNJKc5fiG3RaQh9sH1PMd7V3XTq9FlauXYLDXjwMarVsDvdP+pxWrvxQ+Ir7KTjX+qFS6pM0eVXNVzHrPJcGyGGvEiIIAAuEkU8d7qzOXl6X34R1Ytcxb8Rx+fmzdoNdN6Wyp/IRRbUYWVGZhZ9uvcgPTbneWrYuq9uw4xqTtFlL1dGB7LXu/Q0hutrqfMOAlAEV9dYPk+9JeW+/CJMOg+veSy/SbsBxFfneWKKosoZaZ3Ww4wsjjzq0deHp+jSuv0hAPmI6zGWn8+9oV/mH2as0+we4pGK55evpR9+/k2R22x5iq7WXYcSf+/B0CAsFhwEQGxQ11i+0vfl87CbN2P5Yiim+BcEgXikYuELb1HHniPpf3fcS5NnPkeffHqA0tKueJUDHwlhii6vkCla2KcFoLxK9+V/9fWPdFfvMc5hNzlj+Yq2tIrGeJhxw3uf0INj51Ctxt09HmZkEcEUXUU3jFZrfVIAXGP538a+r+h9+XwL6qCHplOP/uN99sYUvqiZf5ixqXjNY/a8l5zDjK6dmr+qPHX2EudpBKboclHR59mnBKDgWD7f3aYEdtdY/p13D6c9+79UwqRlbJz86yy9sWazc5gxvHpb4oW/qrzune2WydHMifiMAFh5LN/MOyBi15eA5QXA18by9d2d4F0JAlrasKwAYCxfy90IvsxKwHICgLF8s+6KiFsPApYRAIzl67H7wKfZCZheADCWb/ZdEPHnJ6D1a9MKgGssX+k59l335fvyWL7WOyH86UfAlALQ994u9E3s+84ZacsqNMc+fyGFp9PS6r58/ZocnkHgPwKmEwD+Sa0VL8whnoTyvzSkv+KvsfJ30Ru36e+cUFO6JdQEAfMRMJUA3Nm6mfOru0pg5ltP+b58/qoqfi5aCaKwIZeAHvVNJQBy55F3Aeb58Mx0X74rbjyDgNIETCUAt9S8SXL+rjn2G7Tq65wPj6eckmwMFUHAIgRMJQBhYWUlYfd2jn1JTqRUwi/TSKGGOgoSMJUA7Nnn3Z12X/17X77cOfYV5H3NlB9+meYaC7wg0ouBqQTg5Tc2esTp+G/xZOT78vHLNB41IwppQMBUAvDt9786fyrLHRe+9/zhKU9Tm67DjHtfPn6Zxl3zYb0OBEwlAMyHJ43kH7Tg6av5PS88IcfMmGXEQ3pbPvyMVxl28ccv0xi2bXwxMNMJADcS/6QV/4AFzy7DS7M7B9Jb6z7gTYZf7PhlGsO3kdYB6unPlAKgJzC5vo3wqzBGiEEuR9RXhgAEQBmOHlsxwq/CGCEGj4GhoKoEIACq4oVxEDA2AQiAsdsH0VmcgN7pQQD0bgH4BwEdCUAAdIQP1yCgNwEIgN4tAP8goCMBCICO8OHatwkYIXsIgBFawaQxhPoTTa8VSO81K0W/dAihxLvLKrqwTbbNPtiXSTEZOmwIgKGbx7jBdQz3o4NtQ2harSBqHx5A4aWU35XYJttmH+yLfRqXiDkjU77VzMkBUXtBoH0lP9rUrDRFqdDp3YXBvtgnRMAdIWnrIQDSuPlsrTDxsP/l+qV0y39ZvVJULoBM/2eUBOxGCQRxmIPAwBsCKFLDT/6CVPhIYEAVKEBBLlLfQwCkkvPRek3K6b/LGCEGqzS//q1pFZI+kkfT8uI5gM65GiEGnREo5h4CoBhK3zBUNVj/XcYIMchpbSPV1b81jUQDsYCAjxGAAPhYgyNdEMhPAAKQnwZeg4CPEYAA+FiDI119CRjNOwTAaC2CeEBAQwIQAA1hwxUIGI0ABMBoLYJ4QEBDAhAADWHDlW8TMGL2EAAjtgpiAgGNCEAANAINNyBgRALmFoCgQPJv34CChnag4Gl9KWTeA4oubJNtsw8SfRmxARETCMghYFoB8KtVmYIn9qSg9vXJv2YVspcNlsOhyLpsk22zD/bFPossiJUgUAIBo242pQD41YymUg90JHtoac24si/2CRHQDDkcaUDAfAJQKpACe7fUAE3RLgJ7tSAKDix6I9aCgMkImE4A/BtWFw/3tfvkL9iefCTg36B6wdV4DwKmJGA6AbBXraQ7aCPEoDsEBOAxASMXNJ0A+FUN152nEWLQHQICsAQB0wmAvVwZ3cEbIQbdISAASxAwnQBYgjqSAAGDEIAAGKQhEIY1CRg9KwiA0VsI8YGAigQgACrChWkQMDoBCIDRWwjxgYCKBCAAKsKFad8mYIbsIQBmaCXECAIqEYAAqAQWZkHADAQgAGZoJcQIAioRgACoBBZmfZuAWbKHAJilpRAnCKhAAAKgAlSYBAGzEIAAmKWlECcIqEAAAqACVJj0bQJmyh4CYKbWQqwgoDABCIDCQGEOBMxEAAJgptZCrCCgMAEIgMJAYc63CZgtewiA2VoM8YKAggQgAArChCkQMBsBCIDZWgzxgoCCBCAACsKEKd8mYMbsIQBmbDXEDAIKEYAAKAQSZkDAjAQgAGZsNcQMAgoRgAAoBBJmfJuAWbOHAJi15RA3CChAAAKgAESYAAGzEoAAmLXlEDcIKEAAAqAARJjwbQJmzh4CYObWQ+wgIJMABEAmQFQHATMTgACYufUQOwjIJAABkAkQ1X2bgNmzhwCYvQURPwjIIAABkAEPVUHA7AQgAGZvQcQPAjIIQABkwENV3yZghewhAFZoReQAAhIJQAAkgkM1ELACAQiAFVoROYCARAIQAIngUM23CVglexaALKskgzxAAAS8IpAlCoBwwasqKAwCIGARAsIFu0CUaZFskAYIgIAXBLjv20mAAHjBDEVBgCyDQOz74ikA4RSA8AcCPknggigANgiAT7Y9kgYBGwsAnSP8gQAI+CKBc+IRgOO4mTJ3pGXoHq6cGOTUVSpxOTGcz3IoFYZkO3JikJM7B6zEYoQY8vJwHBcFwG4uATibmhe7jo8OGTHIqatUynJi+OmS/gIgJwY5uRuBv1Ix5NmxswDkmEsAzqXkxa7jo0NGDHLqKpWynBh+upSrVBiS7ciJQU7ukgMuUNEIMeSFlHPcnpxw+DdBIP1bNS+iEh9zjv5GQsbVEsupVYB9cwxS7XNdtiG1vtx67JtjkGpnzalsupgtjiBLNSCzHvvmGKSa4dyZgdT6cuuxb45Brh259QVBcIh9///EUwBy2Ej4Sa5BreoLF9Ipa9shrdwV8pO19SBxDIU2eLiC65o5/r8yBHrkB/2+Ozbh+0ziGDzEXaiYHP6FjElYIXf/keCyyCo2oh/FDQILAIl6vl98Y5r/3F//osy395Lj0hXNYmZf7DP3+GnZPs0e/45/cmjg0St0LlO76wHsi33uOp/j8/xlAxANuPq8UwCIbKYSABL/ck+coYyXP6KsfT9Qzu9/k+Oy8qMDbJNtsw/2xT5F14r8sy22ybbZB/tSxHA+I2yTbbMP9sU+822W9XJvYi61OpBOi09k0b7EbEpUQQzYJttmH+yLfcoKOl9lZsFMmA0zYlb5Nivykm2ybfbBvtinIoYVMZLX550CkOMQvhAEQTs5VyQB0UjWVcrZ9z1lrfucMhZvpvS5byu6sE22zT5I9CV6VPZftMm22Qf7Mlv8l8QP40UnrlL/o5l02+fpFL7jsqIL22Tb7IN9KQtftGZy/mIGUv+zHPYr+7iyUwAunopLteWdE/A6LCAAAgUIWOqtIHyZ+uexi5yTUwD4hbhsExf8gwAIWJ/AtVP+awKQnet4WxD/rJ87MgQB3yUgdnEhW7CvdRG4JgAX/zr0h7jyiLjgHwRAwLoEjlw8eSDeld41AeAVAgmb+BkLCIDAfwSs9KpgH79OAK5mCBv5EMFKCSMXEACBPAJi58++mmnfkPcu7/E6AUj759B5cTTgQN4mPIIACFiKgGD7PO1cbGL+nK4TAN7gIFrIz1hAAASsRcBGQqG+XUgAUhLidomHCl9bK3VkAwLSCFillnhq/1VSQty14T9XXoUEwLlBsD3jfMYDCICARQjYCn36c2JFCkByQuw2IuE3LoAFBEDA9ARO5PXpwnkUKQBcTBBsM/gZCwiAgLkJCAJNd5eBWwFgxRArfuquItaDgNUJWCE/7sPcl93l4lYAnBUE2xTRgGlmC3LGjAcQAAEnAe67NptjkvONm4diBSD55IFfxWsBy93UxWoQAAFDExCWJ8Uf/L/iQixWALiiPd1/jigC1315gNdjAQEQMDSBpLy+W3yMJQpAYuL+NEGwjS7eDLaCgLUImD8bxwjuuyXlUaIAsAG+iCAIwov8GgsIgICxCXBfFQ/9t3sSpUcCwIaSEzKmiYZ/5tdYQAAEjElAIDqanOD/mKfReSwARMeyBYetPwmCdlPxepoFyoEACIiX6oQruZTbj2h/jqc4vBAAopRTsb8IZBvvqXGUAwEzEjBrzNw3L8QfOulN/F4JABsWrwesEU8FnuPXWEAABAxCQBCe4r7pbTReCwA7SE6Im+kgWlP6hMYAAANQSURBVMKvsYAACOhLgD+QkxLiYqREIUkA2FFKfOw0cggr+TUWEAABnQgItIw/kKV6lywA7DDpZNwYiACTwGIVAmbKQ/zkX5WUEDtFTsyyBEB0LIgiMFog4QnxNf5BAAQ0IuAQ6Enxk3+EXHdyBcDpPzk+br54TWCUqEiCcwUeQAAEVCEgCJTrEISHUhJi5ynhQBEB4EBS4mPfFI8EBomvs8QF/yAAAsoTyBL7WI+UhLjVSplWTAA4oJSEg+8KObltxCBP8XssIGAmAoaOVRD+yHZQy5SEuF1KxqmoAHBgyX8dOpqTSw1FEdjM77GAAAjIIyCeWm9LyrjU4OLJ2G/kWSpcW3EBYBcXT8WlJsfH9RPPVSaLQnCV12EBARDwjoDYd7LFi32PJifE9aZ/fkj3rrZnpVURAJdr8XDlRXLYG4oXLg651uEZBECgZALOPuOwN0hJiF1acmnpJVQVAA6LZxVKToht7XAII8SkknkdFhAwGgGjxMN9xOFwjOQ+w31H7bhUF4B/ExBSTsatupqdVVs8n1klLhgu/BcMnkCACXCfEJfV3EdSTh58S1ynSR/RSgDEfIgu/30kOTkhbkSukNtETHaruGiSpNM5HkDAgAS4D4jLNu4TYt94iPuIlmFqKgCuxC6cPPytmGwfTpoEYadrPZ5BwKcICMIu7gNiX+jNfUKP3HURAFeinHRSQtzdDsHRAkLgooJnrQlo7k/s+LzPi/t+N+4DmvvP51BXAXDFkZJw8EsRxt1Xs3MqkkBjxUOifeLicG3HMwiYmYB4npsjDul9Ju7Qo3gfF/f1brzPGyEnQwiAC8Sl04dTkhJiXxMPiTpkZTiiBXJMJBI+Fo8OMA2ZCxKezUEgb+q8T3gfzs7OiUyOj+uSEh/7Ju/jRkrAUAKQH0zaP4fOJ8cfXJ4UH9czKSGlvIMcXcSjg6XikcHx/OXwGgSMQsC5bwq0zCFQV95nk+Jje/A+bLROn5+XYQUgf5BEv1xNiT/4mXh0wN+KquO4eDUsx5HT2EFCf0FwPE4kvCUeZu0VSPhaEITj4uu/xOfU623gHQgUJuDJGt6X/t2nxH1L3MeI9jr3OYFm8T6Y7aAmvE+KR651xH10SkpC7Ke8z3piW+8y/w8AAP//tZCzzwAAAAZJREFUAwDFx6t6njIInwAAAABJRU5ErkJggg==" alt="" width="52" height="52" style="border-radius:12px;flex:0 0 auto"><h1 class="sp">2027 work and life plan</h1><button id="install" class="btn sm" hidden style="background:#ffb703;border-color:#ffb703;color:#14213d">Install as app</button></div>
+  <p>VTT hours from 30 Nov 2026 to 31 Dec 2027, plus personal goals and habits.</p>
+  <div class="status" id="status">Loading your saved data…</div>
+</div></header>
+<nav><div class="wrap" id="tabs">
+  <button data-tab="stats">Stats</button>
+  <button data-tab="plan">Daily plan</button>
+  <button data-tab="projects">Projects</button>
+  <button data-tab="goals">Goals</button>
+  <button data-tab="habits">Habits</button>
+  <button data-tab="notes">Notes</button>
+  <button data-tab="settings">Settings</button>
+</div></nav>
+<main><div class="wrap" id="view"></div></main>
+
+<script>
+{
+const ICON_PNG = "data:image/png;base64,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";
+const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const clone = o => JSON.parse(JSON.stringify(o));
+const r2 = x => Math.round(x * 100) / 100;
+const fh = x => (Math.round(x * 100) / 100).toLocaleString("en-GB", {maximumFractionDigits: 2});
+const f0 = x => Math.round(x).toLocaleString("en-GB");
+const pct = x => x == null || isNaN(x) ? "–" : (x * 100).toFixed(1).replace(/\.0$/, "") + "%";
+
+/* ---------- calendar ---------- */
+const DAY = 864e5;
+const toISO = t => new Date(t).toISOString().slice(0, 10);
+const fromISO = s => Date.UTC(+s.slice(0, 4), +s.slice(5, 7) - 1, +s.slice(8, 10));
+const START = fromISO("2026-11-30"), END = fromISO("2027-12-31");
+const HOL = {"2026-12-24":"Christmas Eve","2026-12-25":"Christmas Day","2027-01-01":"New Year's Day","2027-01-06":"Epiphany","2027-03-26":"Good Friday","2027-03-29":"Easter Monday","2027-05-06":"Ascension Day","2027-06-25":"Midsummer Eve","2027-12-06":"Independence Day","2027-12-24":"Christmas Eve"};
+const LEAVE = new Set();
+for (const [a, b] of [["2027-07-05","2027-07-30"],["2027-12-27","2027-12-31"]]) for (let t = fromISO(a); t <= fromISO(b); t += DAY) LEAVE.add(toISO(t));
+const DAYS = [];
+for (let t = START; t <= END; t += DAY) {
+  const d = new Date(t), wd = (d.getUTCDay() + 6) % 7, iso = toISO(t);
+  const def = wd >= 5 ? "Weekend" : HOL[iso] ? "Holiday" : LEAVE.has(iso) && !wd5(wd) ? "Leave" : "Work";
+  DAYS.push({iso, t, wd, def, month: iso.slice(0, 7), mon: toISO(t - wd * DAY)});
+}
+function wd5(wd){return wd >= 5}
+const WEEKS = [...new Set(DAYS.map(d => d.mon))];
+const MONTHS = [...new Set(DAYS.map(d => d.month))];
+const MNAME = m => new Date(fromISO(m + "-01")).toLocaleDateString("en-GB", {month: "short", year: "numeric", timeZone: "UTC"});
+const nowLocal = new Date();
+const TODAY = toISO(Date.UTC(nowLocal.getFullYear(), nowLocal.getMonth(), nowLocal.getDate()));
+const isoWeek = t => { const th = t + (3 - (new Date(t).getUTCDay() + 6) % 7) * DAY, y = new Date(th).getUTCFullYear(); return "Week " + Math.ceil(((th - Date.UTC(y, 0, 1)) / DAY + 1) / 7) + ", " + y; };
+
+/* ---------- defaults ---------- */
+const CATS = [
+  {k: "r", label: "Research projects", short: "Research", num: "project numbers"},
+  {k: "prep", label: "Project preparation", short: "Prep", num: "51400"},
+  {k: "sales", label: "Sales", short: "Sales", num: "51402"},
+  {k: "ipr", label: "IPR", short: "IPR", num: "51403"},
+  {k: "mkt", label: "Customer marketing", short: "Marketing", num: "51406"},
+  {k: "plat", label: "Platform / equipment / investment", short: "Platform", num: "unit number"},
+  {k: "oh", label: "General overhead", short: "General OH", num: "unit number"}];
+const DEF = {
+  core: {hrs: 7.5, ut: 0.9, at: 1,
+    tmpl: [[6.75,.5,.25,0,0,0,0],[6.75,.25,0,0,.5,0,0],[6.75,0,.25,.5,0,0,0],[6.75,.5,.25,0,0,0,0],[6.75,.25,.25,0,.25,0,0]],
+    projects: [
+      {name: "Project A (main)", num: "P-xxxx", start: "2026-11-30", end: "2027-12-31", alloc: 950},
+      {name: "Project B", num: "P-xxxx", start: "2027-01-01", end: "2027-06-30", alloc: 400},
+      {name: "Project C", num: "P-xxxx", start: "2027-03-01", end: "2027-12-31", alloc: 300}],
+    types: {}},
+  actuals: {d: {}},
+  notes1: {d: {}, wk: {}},
+  notes2: {d: {}, wk: {}},
+  goals: {list: [
+    G("Health","Run a 10 km race under 60 min","Energy for work and family","Runs done",120,"High",["Run 5 km non-stop","Run 8 km","Race 10 km","Keep 3 runs a week"],"Mon, Wed, Sat 6:30 to 7:15"),
+    G("Health","Sleep 7 h or more most nights","Focus and mood","Nights with 7 h+",250,"High",["Screens off at 22:30","Steady wake time","No caffeine after 14:00","Hold the routine"],"In bed by 22:45"),
+    G("Health","Strength training twice a week","Stay strong, avoid back pain","Gym sessions",90,"Medium",["Learn the basic lifts","Add weight monthly","Body check","Keep going"],"Tue, Thu after work"),
+    Object.assign(G("Career","Hit 90% utilization every month","VTT target","Months on target",12,"High",["Q1 on target","Q2 on target","Q3 on target","Q4 on target"],"Fri 15 min timesheet check"), {auto: "util"}),
+    G("Career","Lead or co-write 2 project proposals","Next projects for my hours","Proposals submitted",2,"High",["Find call and partners","Proposal 1 submitted","Find second call","Proposal 2 submitted"],"Thu prep block (51400)"),
+    G("Career","Publish 2 papers or reports","Visibility and expertise","Publications",2,"Medium",["Outline paper 1","Submit paper 1","Draft paper 2","Submit paper 2"],"2 h writing on Wed"),
+    G("Learning","Finish a professional certificate","Grow in my field","Modules done",12,"Medium",["Modules 1 to 3","Modules 4 to 6","Modules 7 to 9","Exam"],"2 study sessions a week"),
+    G("Learning","Improve my Finnish one level","Daily life and work","Lessons done",80,"Medium",["Course enrolled","20 lessons","50 lessons","Level test"],"2 lessons a week"),
+    G("Money","Save 6,000 € (example amount)","Safety buffer","€ saved",6000,"High",["1,500 €","3,000 €","4,500 €","6,000 €"],"Auto-transfer on payday"),
+    G("Money","Invest every month","Long-term wealth","Months invested",12,"Medium",["Set up monthly plan","Review costs","Rebalance","Year review"],"Payday auto-invest"),
+    G("Family","Weekly quality time with family","What matters most","Family days",45,"High",["Plan a monthly outing","Spring trip","Summer holiday","Christmas plans"],"Saturday afternoon"),
+    G("Personal growth","Read 24 books","Ideas and calm","Books read",24,"Low",["6 books","12 books","18 books","24 books"],"20 min before bed"),
+    G("Fun & travel","Take 2 trips","Rest and adventure","Trips taken",2,"Low",["Pick destinations","Book trip 1","Trip 1 (July)","Trip 2"],"Monthly travel savings"),
+    G("Home","Finish 6 home and admin projects","Less stress at home","Projects done",6,"Low",["Declutter storage","Taxes and papers","Fix-ups","Winter prep"],"Sunday home hour"),
+    NOTEGOAL()],
+    review: {}},
+  habits: {list: [
+    {name: "Run", goal: "10 km race", target: 3}, {name: "Sleep 7 h+", goal: "Sleep", target: 5}, {name: "Gym", goal: "Strength", target: 2},
+    {name: "Writing / study block", goal: "Papers, certificate", target: 2}, {name: "Finnish lesson", goal: "Finnish", target: 2},
+    {name: "Read 20 min", goal: "24 books", target: 5}, {name: "Family time", goal: "Family", target: 1}, {name: "Weekly review", goal: "All goals", target: 1}, NOTEHABIT()],
+    weeks: {}}
+};
+function NOTEGOAL(){return Object.assign(G("Learning","Log one thing I learned every day","Learning sticks when I write it down","Days logged",365,"High",["60 days logged","150 days logged","240 days logged","365 days logged"],"5 minutes at the end of each day"), {auto: "notes"})}
+function NOTEHABIT(){return {name: "Everyday note", goal: "Daily learning", target: 7, auto: "notes"}}
+const NF = [["learn","What I learned"],["take","Key takeaway"],["src","Where it came from"],["apply","How I'll apply it"]];
+const WF = [["best","Best thing I learned this week"],["applied","What I actually applied"],["pattern","A pattern I noticed"],["next","What I want to learn next week"]];
+const MP = iso => "n" + iso.slice(0, 4) + iso.slice(5, 7);
+const NPARTS = MONTHS.map(m => "n" + m.replace("-", ""));
+function legacy(kind, key){ for (const p of ["notes1", "notes2"]) { const v = S[p] && S[p][kind] && S[p][kind][key]; if (v) return [p, v]; } return null; }
+function nget(kind, key){ const o = (S[MP(key)] || {})[kind] || {}; return o[key] || (legacy(kind, key) || [])[1]; }
+function nensure(kind, key){ const p = MP(key); S[p][kind] = S[p][kind] || {};
+  if (!S[p][kind][key]) { const l = legacy(kind, key); if (l) { S[p][kind][key] = clone(l[1]); delete S[l[0]][kind][key]; save(l[0]); } else S[p][kind][key] = {}; }
+  return S[p][kind][key]; }
+function ntidy(kind, key){ const p = MP(key), o = (S[p][kind] || {})[key]; if (o && !Object.keys(o).some(k => k === "pad" ? padText(o.pad).trim() : String(o[k] || "").trim())) delete S[p][kind][key]; }
+const HLC = {"rgb(255, 224, 102)": "y", "rgb(155, 233, 168)": "g", "rgb(255, 179, 199)": "p", "rgb(165, 216, 255)": "b"};
+const HLHEX = {y: "#ffe066", g: "#9be9a8", p: "#ffb3c7", b: "#a5d8ff"};
+const ALLOW = {B:1, STRONG:1, I:1, EM:1, U:1, UL:1, OL:1, LI:1, H3:1, P:1, BR:1, DIV:1, SPAN:1, MARK:1};
+function cleanNode(node){
+  [...node.childNodes].forEach(c => {
+    if (c.nodeType === 3) return;
+    if (c.nodeType !== 1) { c.remove(); return; }
+    cleanNode(c);
+    const tag = c.tagName;
+    if (/^(SCRIPT|STYLE|TEMPLATE|IFRAME|OBJECT|EMBED|SVG|MATH|TITLE|NOSCRIPT)$/.test(tag)) { c.remove(); return; }
+    if (!ALLOW[tag]) { c.replaceWith(...c.childNodes); return; }
+    if (tag === "SPAN" || tag === "MARK") {
+      const k = tag === "MARK" ? c.getAttribute("data-c") : HLC[(c.style && c.style.backgroundColor) || ""];
+      const fw = c.style && /bold|[6-9]00/.test(c.style.fontWeight), fi = c.style && c.style.fontStyle === "italic", fu = c.style && /underline/.test(c.style.textDecoration || c.style.textDecorationLine || "");
+      let inner = [...c.childNodes], el = null;
+      const wrap = t => { const w = document.createElement(t); w.append(...inner); inner = [w]; return w; };
+      if (fu) wrap("u"); if (fi) wrap("i"); if (fw) wrap("b");
+      if (HLHEX[k]) { el = wrap("mark"); el.setAttribute("data-c", k); }
+      c.replaceWith(...inner); return;
+    }
+    const hk = c.style && HLC[c.style.backgroundColor || ""];
+    if (hk && !/^(UL|OL)$/.test(tag)) { const mk = document.createElement("mark"); mk.setAttribute("data-c", hk); mk.append(...c.childNodes); c.append(mk); }
+    [...c.attributes].forEach(a => c.removeAttribute(a.name));
+  });
+}
+function clean(html){ const t = document.createElement("template"); t.innerHTML = html || ""; cleanNode(t.content); return t.innerHTML; }
+function padText(html){ if (!html) return ""; const t = document.createElement("template"); t.innerHTML = html; t.content.querySelectorAll("li,p,div,h3,br,ul,ol").forEach(e => { e.before(" "); e.append(" "); }); return t.content.textContent; }
+function padHtml(n){
+  if (!n) return "";
+  if (n.pad) return clean(n.pad);
+  const parts = [];
+  if (n.learn) parts.push(`<p>${esc(n.learn)}</p>`);
+  if (n.apply) parts.push(`<ul><li><b>Apply:</b> ${esc(n.apply)}</li></ul>`);
+  return parts.join("");
+}
+const note = iso => nget("d", iso);
+const logged = iso => { const n = note(iso); return !!(n && (padText(n.pad).trim() || NF.some(([k]) => String(n[k] || "").trim()))); };
+const notesInWeek = mon => DAYS.filter(d => d.mon === mon && logged(d.iso)).length;
+const allLogged = () => DAYS.filter(d => logged(d.iso));
+function G(area, goal, why, measure, target, pri, ms, habit){return {area, goal, why, measure, target, now: null, pri, ms: ms.map(t => ({t, done: false})), habit}}
+const AREAS = ["Health","Career","Learning","Money","Family","Relationships","Personal growth","Home","Fun & travel","Community"];
+
+NPARTS.forEach(p => DEF[p] = {d: {}, wk: {}});
+let S = clone(DEF);
+let tab = "stats", weekSel = null, habitWeek = null, areaFilter = "All", confirmReset = false;
+try { tab = localStorage.getItem("plan27.tab") || "stats"; } catch (e) {}
+
+/* ---------- computation ---------- */
+function dayType(d){return S.core.types[d.iso] || d.def}
+function compute(){
+  const c = S.core, P = c.projects;
+  const plan = {}, wdCount = P.map(() => 0);
+  const types = DAYS.map(dayType);
+  P.forEach((p, k) => { DAYS.forEach((d, i) => { if (types[i] === "Work" && p.start && p.end && d.iso >= p.start && d.iso <= p.end) wdCount[k]++; }); });
+  const rate = P.map((p, k) => wdCount[k] ? (+p.alloc || 0) / wdCount[k] : 0);
+  const projPlan = P.map(() => 0), projBooked = P.map(() => 0);
+  let unassigned = 0;
+  DAYS.forEach((d, i) => {
+    const o = {type: types[i], cats: [0,0,0,0,0,0,0], proj: P.map(() => 0)};
+    if (o.type === "Work") {
+      const row = c.tmpl[d.wd] || [0,0,0,0,0,0,0], sum = row.reduce((a, b) => a + b, 0) || 1;
+      o.cats = row.map(v => v * c.hrs / sum);
+      const act = P.map((p, k) => p.start && p.end && d.iso >= p.start && d.iso <= p.end ? rate[k] : 0);
+      const tw = act.reduce((a, b) => a + b, 0);
+      if (tw > 0) o.proj = act.map(w => o.cats[0] * w / tw); else unassigned += o.cats[0];
+      o.proj.forEach((h, k) => projPlan[k] += h);
+    }
+    const a = S.actuals.d[d.iso];
+    if (a) {
+      const pr = P.map((_, k) => +(a.p && a.p[k]) || 0);
+      pr.forEach((h, k) => projBooked[k] += h);
+      o.aR = pr.reduce((x, y) => x + y, 0); o.aA = +a.a || 0; o.aO = +a.o || 0; o.aT = o.aR + o.aA + o.aO;
+    }
+    plan[d.iso] = o;
+  });
+  return {plan, wdCount, rate, projPlan, projBooked, unassigned};
+}
+function agg(C, pred){
+  const x = {wd: 0, rec: 0, r: 0, other: 0, oh: 0, aR: 0, aA: 0, aO: 0, aT: 0, hol: 0, lv: 0};
+  DAYS.forEach(d => { if (!pred(d)) return; const o = C.plan[d.iso];
+    if (o.type === "Work") { x.wd++; x.rec += o.cats.reduce((a, b) => a + b, 0); x.r += o.cats[0]; x.other += o.cats[1]+o.cats[2]+o.cats[3]+o.cats[4]+o.cats[5]; x.oh += o.cats[6]; }
+    if (o.type === "Holiday" && d.wd < 5) x.hol++; if (o.type === "Leave") x.lv++;
+    if (o.aT) { x.aR += o.aR; x.aA += o.aA; x.aO += o.aO; x.aT += o.aT; } });
+  x.ut = x.rec ? x.r / x.rec : null; x.at = x.rec ? (x.r + x.other) / x.rec : null;
+  x.aut = x.aT ? x.aR / x.aT : null; x.aat = x.aT ? (x.aR + x.aA) / x.aT : null;
+  return x;
+}
+const yearElapsed = () => Math.max(0, Math.min(1, (fromISO(TODAY) - fromISO("2027-01-01")) / (365 * DAY)));
+function goalNow(g, C){
+  if (g.auto === "notes") return allLogged().length;
+  if (g.auto === "util") return MONTHS.filter(m => m.startsWith("2027")).filter(m => { const a = agg(C, d => d.month === m); return a.aut != null && a.aut >= S.core.ut - 1e-9; }).length;
+  return g.now;
+}
+function goalStatus(g, C){
+  const now = goalNow(g, C), t = +g.target || 0;
+  if (now == null || now === "" ) return {s: "Not started", p: null};
+  const p = t ? Math.min(1, now / t) : 0;
+  if (p >= 1) return {s: "Done", p};
+  return {s: p >= yearElapsed() - 0.1 ? "On track" : "Behind", p};
+}
+
+/* ---------- persistence ---------- */
+let db = null, uid = null, mode = "local";
+const PARTS = ["core", "actuals", "goals", "habits", "notes1", "notes2", ...NPARTS];
+function migrate(){ if (!S.goals.addedNotes) { if (!S.goals.list.some(g => g.auto === "notes")) S.goals.list.push(NOTEGOAL()); S.goals.addedNotes = true; } if (!S.habits.addedNotes) { if (!S.habits.list.some(h => h.auto === "notes")) S.habits.list.push(NOTEHABIT()); S.habits.addedNotes = true; } }
+const timers = {}, writing = {}, again = {}, dirty = {};
+function setStatus(t){document.getElementById("status").textContent = t}
+function save(part){
+  clearTimeout(timers[part]); dirty[part] = true;
+  if (mode === "local") { const t = ts(); t[part] = Date.now(); setTs(t); }
+  timers[part] = setTimeout(() => flush(part), 700);
+  setStatus("Saving…");
+}
+async function flush(part){
+  if (mode === "local") { dirty[part] = false; try { localStorage.setItem("plan27." + part, JSON.stringify(S[part])); setStatus(ghCfg() ? "Saved on this device. Syncing…" : window.claude ? "Saved in this browser only (cloud saving not available here)." : "Saved on this device. Turn on sync in Settings to use it on other devices."); } catch (e) { setStatus("Could not save in this browser."); }
+    clearTimeout(ghT); ghT = setTimeout(ghSync, 2000); return; }
+  if (writing[part]) { again[part] = true; return; }
+  writing[part] = true; dirty[part] = false;
+  try { await db.collection("data/users/" + uid).doc(part).set(clone(S[part])); setStatus("All changes saved to your account."); }
+  catch (e) { setStatus("Could not save (" + (e && e.code || "error") + "). Your last change may not be stored."); }
+  writing[part] = false;
+  if (again[part]) { again[part] = false; flush(part); }
+}
+/* ---------- GitHub sync (standalone / web app only) ---------- */
+function ts(){ try { return JSON.parse(localStorage.getItem("plan27._ts") || "{}"); } catch (e) { return {}; } }
+function setTs(o){ try { localStorage.setItem("plan27._ts", JSON.stringify(o)); } catch (e) {} }
+function ghCfg(){ if (window.claude) return null; try { const c = JSON.parse(localStorage.getItem("plan27.gh") || "null"); return c && c.token && c.repo ? c : null; } catch (e) { return null; } }
+let ghT = null, ghBusy = false, ghAgain = false, ghMsg = "";
+const b64e = str => { const b = new TextEncoder().encode(str); let x = ""; for (let i = 0; i < b.length; i += 0x8000) x += String.fromCharCode(...b.subarray(i, i + 0x8000)); return btoa(x); };
+const b64d = str => new TextDecoder().decode(Uint8Array.from(atob(str.replace(/\s/g, "")), ch => ch.charCodeAt(0)));
+function setGh(t){ ghMsg = t; setStatus(t); const e = document.getElementById("ghstate"); if (e) e.textContent = t; }
+async function ghSync(){
+  const c = ghCfg(); if (!c) return;
+  if (!navigator.onLine) { setGh("Offline. Your entries are saved on this device and will sync when you're back online."); return; }
+  if (ghBusy) { ghAgain = true; return; }
+  ghBusy = true; setGh("Syncing…");
+  try {
+    const url = "https://api.github.com/repos/" + c.repo.split("/").map(encodeURIComponent).join("/") + "/contents/plan-data.json";
+    const hd = {Authorization: "Bearer " + c.token, Accept: "application/vnd.github+json"};
+    let remote = {parts: {}}, sha = null;
+    const r = await fetch(url + "?t=" + Date.now(), {headers: hd, cache: "no-store"});
+    if (r.status === 200) { const j = await r.json(); sha = j.sha; remote = JSON.parse(b64d(j.content)); remote.parts = remote.parts || {}; }
+    else if (r.status === 401) throw new Error("GitHub did not accept the token");
+    else if (r.status !== 404) throw new Error("GitHub answered " + r.status);
+    const lt = ts(); let changed = false, push = false;
+    PARTS.forEach(p => {
+      const rp = remote.parts[p], l = lt[p] || 0;
+      if (dirty[p]) { push = true; return; }
+      if (rp && rp.ts > l) { S[p] = Object.assign(clone(DEF[p]), rp.data); try { localStorage.setItem("plan27." + p, JSON.stringify(S[p])); } catch (e) {} lt[p] = rp.ts; changed = true; }
+      else if (l && (!rp || l > rp.ts)) push = true;
+    });
+    setTs(lt);
+    if (push) {
+      const out = {app: "plan2027", v: 1, parts: {}};
+      PARTS.forEach(p => { const rp = remote.parts[p]; if (lt[p] && (!rp || lt[p] >= rp.ts)) out.parts[p] = {ts: lt[p], data: S[p]}; else if (rp) out.parts[p] = rp; });
+      const body = {message: "Sync plan", content: b64e(JSON.stringify(out))}; if (sha) body.sha = sha;
+      const pr = await fetch(url, {method: "PUT", headers: hd, body: JSON.stringify(body)});
+      if (pr.status === 409 || pr.status === 422) ghAgain = true;
+      else if (pr.status === 404) throw new Error("repository not found, or the token can't write to it");
+      else if (pr.status === 401 || pr.status === 403) throw new Error("the token can't write to " + c.repo);
+      else if (!pr.ok) throw new Error("GitHub answered " + pr.status);
+    }
+    if (changed) { migrate(); softRender(); }
+    setGh("Synced with GitHub at " + new Date().toLocaleTimeString([], {hour: "2-digit", minute: "2-digit"}) + ".");
+  } catch (e) { setGh("Sync failed: " + (e && e.message || "network error") + ". Your entries are safe on this device."); }
+  ghBusy = false;
+  if (ghAgain) { ghAgain = false; setTimeout(ghSync, 1500); }
+}
+if (!window.claude) {
+  addEventListener("online", () => ghSync());
+  document.addEventListener("visibilitychange", () => { if (document.visibilityState === "visible") ghSync(); });
+  setInterval(() => { if (document.visibilityState === "visible") ghSync(); }, 60000);
+  if ("serviceWorker" in navigator && location.protocol === "https:") navigator.serviceWorker.register("sw.js").catch(() => {});
+}
+function loadLocal(){
+  PARTS.forEach(p => { try { const v = localStorage.getItem("plan27." + p); if (v) S[p] = Object.assign(clone(DEF[p]), JSON.parse(v)); } catch (e) {} });
+}
+let pendingRender = false;
+function softRender(){
+  const a = document.activeElement;
+  if (a && (/INPUT|TEXTAREA|SELECT/.test(a.tagName) || a.isContentEditable) && view.contains(a)) { pendingRender = true; return; }
+  render();
+}
+(async () => {
+  const dk = await window.claude?.use?.("desktop").catch(() => null);
+  if (!dk) return;
+  try { if (dk.app && dk.app.dock) dk.app.dock.setIcon(ICON_PNG).catch(() => {}); } catch (e) {}
+  try { if ((await dk.install.state()) === "available") { const b = document.getElementById("install"); b.hidden = false;
+    b.onclick = () => dk.install.request().then(r => { if (r === "installed") b.hidden = true; }).catch(() => {}); } } catch (e) {}
+})();
+(async () => {
+  const c = window.claude;
+  const [d, u] = await Promise.all([c?.use?.("db"), c?.use?.("user")]).catch(() => [null, null]);
+  uid = u ? await u.id().catch(() => null) : null;
+  if (!d || !uid) { mode = "local"; loadLocal(); migrate(); setStatus(c ? "Saving in this browser only. Open the page signed in to claude.ai to save to your account." : (ghCfg() ? "Saved on this device. Syncing with GitHub…" : "Saved on this device. Turn on sync in Settings to use it on other devices.")); render(); ghSync(); return; }
+  db = d; mode = "db";
+  let got = 0;
+  const timer = setTimeout(() => setStatus("Can't reach your saved data yet. Changes will save when the connection returns."), 10000);
+  PARTS.forEach(p => {
+    db.collection("data/users/" + uid).doc(p).onSnapshot(snap => {
+      if (snap.metadata.hasPendingWrites || writing[p] || dirty[p]) return;
+      if (snap.exists) { S[p] = Object.assign(clone(DEF[p]), clone(snap.data())); migrate(); }
+      if (!snap.metadata.fromCache) { got++; if (got >= PARTS.length) { clearTimeout(timer); setStatus("Saved to your account. Open this link on any device."); } }
+      softRender();
+    }, e => { clearTimeout(timer); setStatus("Saved data unavailable (" + (e && e.code || "error") + ")."); });
+  });
+})();
+
+/* ---------- views ---------- */
+const view = document.getElementById("view");
+function tileH(label, val, expl, color){return `<div class="tile" style="--c:${color}"><div class="l">${label}</div><div class="num">${val}</div><div class="e">${expl}</div></div>`}
+
+function vStats(C){
+  const y = agg(C, d => d.iso >= "2027-01-01"), s = agg(C, d => d.iso < "2027-01-01");
+  const curWeek = DAYS.find(d => d.iso === TODAY)?.mon;
+  const w = curWeek ? agg(C, d => d.mon === curWeek) : null;
+  const ut = S.core.ut, at = S.core.at;
+  const dial = (l, v, t, tgt) => `<div class="dial ${v == null ? "" : v >= tgt - 1e-9 ? "ok" : "bad"}"><div class="l">${l}</div><div class="num">${v == null ? "–" : pct(v)}</div><div class="t">${t}</div></div>`;
+  const all = agg(C, () => true);
+  let h = `<section><div class="hero" style="margin-top:0">
+    ${dial("Utilization 2027 (plan)", y.ut, "Research ÷ all recorded hours. Target " + pct(ut), ut)}
+    ${dial("Activity rate 2027 (plan)", y.at, "Research + 51400/02/03/06 numbers ÷ recorded. Target " + pct(at), at)}
+    ${dial("Utilization (actual so far)", all.aut, all.aT ? fh(all.aT) + " h recorded" : "Enter hours in the Daily plan", ut)}
+    ${dial("Activity rate (actual so far)", all.aat, all.aT ? "Drops when you book general overhead" : "Nothing recorded yet", at)}
+  </div></section>`;
+  h = h.replace('<section><div class="hero"', '<section style="background:var(--band);border-radius:16px;padding:12px"><div class="hero"');
+  h += `<section><h2>2027 hours</h2><div class="grid">
+    ${tileH("Recorded hours", f0(y.rec), "Working days × " + fh(S.core.hrs) + " h. Absences are not counted.", "#14213d")}
+    ${tileH("Research project hours", f0(y.r), "Booked to your research projects.", "#1a8f87")}
+    ${tileH("Prep, sales, IPR, marketing", f0(y.other), "51400, 51402, 51403, 51406. Count for activity.", "#e8553a")}
+    ${tileH("General overhead", f0(y.oh), "Keep at 0 for a 100% activity rate.", "#5c677d")}
+  </div></section>
+  <section><h2>2027 calendar</h2><div class="grid">
+    ${tileH("Working days", y.wd, "Weekdays minus holidays and leave.", "#3a506b")}
+    ${tileH("Leave days", y.lv, "Change days to Leave in the Daily plan.", "#6b3fa0")}
+    ${tileH("Weekday public holidays", y.hol, "Finnish holidays that fall Mon to Fri.", "#3a506b")}
+    ${tileH("Research h per full week", fh(S.core.tmpl.reduce((a, r) => a + r[0], 0)), "From your week template.", "#1a8f87")}
+  </div></section>
+  <section><h2>30 Nov to 31 Dec 2026</h2><div class="grid">
+    ${tileH("Working days", s.wd, "Christmas Eve and Day are holidays.", "#5c677d")}
+    ${tileH("Research hours", fh(s.r), "Planned on research projects.", "#5c677d")}
+    ${tileH("Utilization (plan)", pct(s.ut), s.aT ? "Actual " + pct(s.aut) : "Actual: nothing recorded yet", "#5c677d")}
+    ${tileH("Activity rate (plan)", pct(s.at), s.aT ? "Actual " + pct(s.aat) : "No general overhead planned", "#5c677d")}
+  </div></section>`;
+  const ms = MONTHS.map(m => ({m, a: agg(C, d => d.month === m)}));
+  const mx = Math.max(...ms.map(x => x.a.rec), 1);
+  h += `<section><h2>Month by month</h2><div class="card"><div class="legend"><span><i style="background:var(--teal)"></i>Research</span><span><i style="background:var(--coral)"></i>Prep, sales, IPR, marketing</span><span><i style="background:var(--mute)"></i>General overhead</span><span>Right: planned utilization · actual</span></div><div class="months">` +
+    ms.map(({m, a}) => `<div class="mrow"><div>${MNAME(m)}</div><div class="bar" style="background:transparent">
+      <i style="width:${a.r / mx * 100}%;background:var(--teal)"></i><i style="width:${a.other / mx * 100}%;background:var(--coral)"></i><i style="width:${a.oh / mx * 100}%;background:var(--mute)"></i></div>
+      <div class="v">${pct(a.ut)} · <span class="${a.aut != null && a.aut < ut ? "low" : ""}">${a.aut == null ? "–" : pct(a.aut)}</span></div></div>`).join("") +
+    `</div></div></section>`;
+  h += `<section><h2>Month table</h2><div class="card scroll"><table><thead><tr><th>Month</th><th>Days</th><th>Recorded h</th><th>Research h</th><th>Other h</th><th>Util plan</th><th>Activity plan</th><th>Util actual</th><th>Activity actual</th></tr></thead><tbody>` +
+    ms.map(({m, a}) => `<tr><td>${MNAME(m)}</td><td>${a.wd}</td><td>${fh(a.rec)}</td><td>${fh(a.r)}</td><td>${fh(a.other + a.oh)}</td><td>${pct(a.ut)}</td><td>${pct(a.at)}</td><td class="${a.aut != null && a.aut < ut ? "low" : ""}">${pct(a.aut)}</td><td class="${a.aat != null && a.aat < at ? "low" : ""}">${pct(a.aat)}</td></tr>`).join("") +
+    `</tbody></table></div></section>`;
+  h += `<section><h2>Projects</h2><div class="cards">` + S.core.projects.map((p, k) => projMini(p, k, C)).join("") + `</div></section>`;
+  return h;
+}
+function projMini(p, k, C){
+  const al = +p.alloc || 0, b = C.projBooked[k], pl = C.projPlan[k];
+  return `<div class="card"><div class="row"><h3>${esc(p.name || "Project " + (k + 1))}</h3><span class="sp"></span><span class="pill p-grey">${esc(p.num)}</span></div>
+    <div class="muted">${f0(al)} h allocated · ${fh(pl)} h planned · ${fh(b)} h booked</div>
+    <div class="bar" style="margin-top:8px"><i style="width:${al ? Math.min(100, b / al * 100) : 0}%;background:var(--teal)"></i></div>
+    <div class="muted" style="margin-top:4px">${al ? pct(b / al) : "–"} used · ${fh(al - b)} h remaining</div></div>`;
+}
+
+function vPlan(C){
+  const P = S.core.projects;
+  if (!weekSel) weekSel = DAYS.find(d => d.iso === TODAY)?.mon || (TODAY < DAYS[0].iso ? WEEKS[0] : WEEKS[WEEKS.length - 1]);
+  const wi = WEEKS.indexOf(weekSel), wa = agg(C, d => d.mon === weekSel);
+  let h = `<section><div class="row"><button class="btn sm" data-wk="-1" ${wi <= 0 ? "disabled" : ""}>‹ Prev</button>
+    <div class="sp" style="text-align:center"><h2 style="margin:0">Week of ${new Date(fromISO(weekSel)).toLocaleDateString("en-GB", {day: "numeric", month: "short", year: "numeric", timeZone: "UTC"})}</h2><div class="muted">${isoWeek(fromISO(weekSel))}</div></div>
+    <button class="btn sm" data-wk="1" ${wi >= WEEKS.length - 1 ? "disabled" : ""}>Next ›</button></div>
+    <div class="row" style="justify-content:center;margin-top:8px"><button class="btn sm" data-wk="today">This week</button></div>
+    <div class="grid" style="margin-top:12px">
+    ${tileH("Planned research", fh(wa.r) + " h", "of " + fh(wa.rec) + " h recorded", "#1a8f87")}
+    ${tileH("Planned util / activity", pct(wa.ut) + " / " + pct(wa.at), "Targets " + pct(S.core.ut) + " / " + pct(S.core.at), "#14213d")}
+    ${tileH("Recorded so far", fh(wa.aT) + " h", wa.aT ? "Research " + fh(wa.aR) + " h" : "Type your hours below", "#6b3fa0")}
+    ${tileH("Actual util / activity", pct(wa.aut) + " / " + pct(wa.aat), "From the hours you entered", wa.aut != null && wa.aut < S.core.ut ? "#e8553a" : "#3a506b")}
+    </div></section><section class="cards">`;
+  DAYS.filter(d => d.mon === weekSel).forEach(d => {
+    const o = C.plan[d.iso], a = S.actuals.d[d.iso] || {};
+    const cls = o.type === "Work" ? "" : o.type === "Holiday" ? "hol" : o.type === "Weekend" ? "off" : "lv";
+    const name = new Date(d.t).toLocaleDateString("en-GB", {weekday: "long", day: "numeric", month: "short", timeZone: "UTC"});
+    h += `<div class="card day ${cls} ${d.iso === TODAY ? "today" : ""}"><div class="row"><h3>${name}</h3><span class="sp"></span>
+      <select style="width:auto" data-set="core.types.${d.iso}" data-def="${d.def}">${["Work","Holiday","Leave","Sick","Weekend"].map(t => `<option ${t === o.type ? "selected" : ""}>${t}</option>`).join("")}</select></div>`;
+    if (HOL[d.iso]) h += `<div class="muted">${HOL[d.iso]}</div>`;
+    if (o.type === "Work") {
+      const pr = P.map((p, k) => ({p, k, h: o.proj[k]})).filter(x => x.h > 0.001);
+      h += `<div class="chips">${pr.map(x => `<span class="pill p-teal">${esc(x.p.name || "Project " + (x.k + 1))} ${fh(x.h)} h</span>`).join("")}
+        ${C.plan[d.iso].proj.reduce((s, v) => s + v, 0) < o.cats[0] - 0.001 ? `<span class="pill p-amber">Research, no project ${fh(o.cats[0] - o.proj.reduce((s, v) => s + v, 0))} h</span>` : ""}
+        ${CATS.slice(1).map((c, i) => o.cats[i + 1] > 0 ? `<span class="pill ${c.k === "oh" ? "p-grey" : "p-coral"}">${c.short} ${fh(o.cats[i + 1])} h</span>` : "").join("")}</div>`;
+    }
+    if (o.type === "Work" || o.aT) {
+      const act = P.map((p, k) => k).filter(k => o.proj[k] > 0.001 || (a.p && +a.p[k]));
+      h += `<details ${o.aT || d.iso <= TODAY ? "open" : ""}><summary>Actual hours ${o.aT ? "· " + fh(o.aT) + " h · util " + pct(o.aR / o.aT) + " · activity " + pct((o.aR + o.aA) / o.aT) : ""}</summary><div class="act">
+        ${act.map(k => `<span>${esc(P[k].name || "Project " + (k + 1))}</span><input type="number" inputmode="decimal" step="0.25" min="0" data-set="actuals.d.${d.iso}.p.${k}" data-num value="${a.p && a.p[k] != null ? a.p[k] : ""}" aria-label="Actual hours ${esc(P[k].name)}">`).join("")}
+        <span>Prep, sales, IPR, marketing, platform</span><input type="number" inputmode="decimal" step="0.25" min="0" data-set="actuals.d.${d.iso}.a" data-num value="${a.a ?? ""}" aria-label="Activity overhead hours">
+        <span>General overhead</span><input type="number" inputmode="decimal" step="0.25" min="0" data-set="actuals.d.${d.iso}.o" data-num value="${a.o ?? ""}" aria-label="General overhead hours">
+        </div>${o.type === "Work" ? `<button class="btn sm" style="margin-top:8px" data-asplan="${d.iso}">Fill with plan</button>` : ""}</details>`;
+    }
+    h += `</div>`;
+  });
+  return h + `</section>`;
+}
+
+function vProjects(C){
+  const P = S.core.projects;
+  const totalR = Object.values(C.plan).reduce((s, o) => s + o.cats[0], 0), alloc = P.reduce((s, p) => s + (+p.alloc || 0), 0);
+  let h = `<section><h2>Projects and allocated hours</h2><p class="muted">Enter each project's dates and the hours you were given. Every research hour is spread over the projects running that day, in proportion to the hours per day each one needs.</p>
+    <div class="grid">${tileH("Allocated", f0(alloc) + " h", "Total across projects", "#14213d")}${tileH("Research time in plan", f0(totalR) + " h", "30 Nov 2026 to 31 Dec 2027", "#1a8f87")}
+    ${tileH("Not yet allocated", f0(totalR - alloc) + " h", totalR - alloc > 0 ? "Find a project for these hours" : "Allocations exceed research time", totalR - alloc > 0.5 ? "#e8553a" : "#3a506b")}${tileH("Booked so far", fh(C.projBooked.reduce((a, b) => a + b, 0)) + " h", "From your actual hours", "#6b3fa0")}</div></section><section class="cards">`;
+  P.forEach((p, k) => {
+    const al = +p.alloc || 0, pl = C.projPlan[k], b = C.projBooked[k];
+    h += `<div class="card"><div class="row"><input class="ghost" data-set="core.projects.${k}.name" value="${esc(p.name)}" aria-label="Project name"><button class="btn x sm" data-delproj="${k}">Remove</button></div>
+      <div class="fields"><label class="f">Project number<input data-set="core.projects.${k}.num" value="${esc(p.num)}"></label>
+      <label class="f">Allocated hours<input type="number" inputmode="decimal" data-num data-set="core.projects.${k}.alloc" value="${p.alloc ?? ""}"></label>
+      <label class="f">Start<input type="date" data-set="core.projects.${k}.start" value="${esc(p.start)}" min="2026-11-30" max="2027-12-31"></label>
+      <label class="f">End<input type="date" data-set="core.projects.${k}.end" value="${esc(p.end)}" min="2026-11-30" max="2027-12-31"></label></div>
+      <div class="bar" style="margin-top:12px"><i style="width:${al ? Math.min(100, b / al * 100) : 0}%;background:var(--teal)"></i></div>
+      <table style="margin-top:8px"><tr><td>Work days in period</td><td>${C.wdCount[k]}</td></tr><tr><td>Hours per work day</td><td>${fh(C.rate[k])}</td></tr>
+      <tr><td>Planned hours</td><td>${fh(pl)}</td></tr><tr><td>Planned vs allocated</td><td class="${Math.abs(pl - al) > 0.5 ? "low" : ""}">${pl - al >= 0 ? "+" : ""}${fh(pl - al)}</td></tr>
+      <tr><td>Booked so far</td><td>${fh(b)}</td></tr><tr><td>Remaining</td><td class="${al - b < 0 ? "low" : ""}">${fh(al - b)}</td></tr><tr><td>% used</td><td>${al ? pct(b / al) : "–"}</td></tr></table></div>`;
+  });
+  h += `</section>${P.length < 8 ? `<button class="btn pri" data-addproj>Add project</button>` : `<p class="muted">Up to 8 projects.</p>`}<p class="muted">The three projects shown at first are samples: replace them with your own.</p>`;
+  return h;
+}
+
+function vGoals(C){
+  const L = S.goals.list, st = L.map(g => goalStatus(g, C));
+  const n = s => st.filter(x => x.s === s).length;
+  const ps = st.filter(x => x.p != null).map(x => x.p);
+  const msTot = L.reduce((a, g) => a + g.ms.filter(m => m.t).length, 0), msDone = L.reduce((a, g) => a + g.ms.filter(m => m.done).length, 0);
+  let h = `<section><div class="grid">${tileH("Goals", L.length, "Across " + new Set(L.map(g => g.area)).size + " areas", "#14213d")}${tileH("Done", n("Done"), "Reached 100%", "#1a8f87")}
+    ${tileH("On track / behind", n("On track") + " / " + n("Behind"), "Year gone: " + pct(yearElapsed()), n("Behind") ? "#e8553a" : "#3a506b")}${tileH("Milestones ticked", msDone + " / " + msTot, "Average progress " + (ps.length ? pct(ps.reduce((a, b) => a + b, 0) / ps.length) : "–"), "#d99a00")}</div>
+    <p class="muted">Example goals: edit any text, type your progress in “Now”, and tick milestones. Status compares your progress with how much of 2027 has passed.</p></section>`;
+  const used = ["All", ...AREAS.filter(a => L.some(g => g.area === a))];
+  h += `<div class="areas">${used.map(a => `<button data-area="${esc(a)}" aria-pressed="${a === areaFilter}">${esc(a)}</button>`).join("")}</div><section class="cards">`;
+  L.forEach((g, i) => {
+    if (areaFilter !== "All" && g.area !== areaFilter) return;
+    const s = st[i], now = goalNow(g, C);
+    const cls = {"Done": "p-done", "On track": "p-teal", "Behind": "p-coral"}[s.s] || "p-grey";
+    h += `<div class="card"><div class="row"><select style="width:auto" data-set="goals.list.${i}.area">${AREAS.map(a => `<option ${a === g.area ? "selected" : ""}>${a}</option>`).join("")}</select>
+      <select style="width:auto" data-set="goals.list.${i}.pri">${["High","Medium","Low"].map(a => `<option ${a === g.pri ? "selected" : ""}>${a}</option>`).join("")}</select><span class="sp"></span><span class="pill ${cls}">${s.s}</span></div>
+      <input class="ghost" style="margin-top:6px" data-set="goals.list.${i}.goal" value="${esc(g.goal)}" aria-label="Goal">
+      <input class="ghost" style="font-weight:400;font-size:14px;min-height:30px" data-set="goals.list.${i}.why" value="${esc(g.why)}" aria-label="Why it matters" placeholder="Why it matters">
+      <div class="fields" style="grid-template-columns:minmax(0,2fr) minmax(0,1fr) minmax(0,1fr);margin-top:6px">
+        <label class="f">Measure<input data-set="goals.list.${i}.measure" value="${esc(g.measure)}"></label>
+        <label class="f">Now${g.auto ? `<input value="${now}" disabled title="Counted from your actual VTT hours">` : `<input type="number" inputmode="decimal" data-num data-set="goals.list.${i}.now" value="${g.now ?? ""}">`}</label>
+        <label class="f">Target<input type="number" inputmode="decimal" data-num data-set="goals.list.${i}.target" value="${g.target ?? ""}"></label></div>
+      <div class="bar" style="margin-top:10px"><i style="width:${(s.p || 0) * 100}%;background:${s.s === "Behind" ? "var(--coral)" : "var(--teal)"}"></i><span class="mk" style="left:${yearElapsed() * 100}%" title="Where you should be"></span></div>
+      <div class="muted" style="margin-top:3px">${s.p == null ? "Not started" : pct(s.p) + " done"} · should be about ${pct(yearElapsed())}${g.auto === "notes" ? " · counted from your Notes" : g.auto ? " · counted from your VTT hours" : ""}</div>
+      <div class="ms">${g.ms.map((m, q) => `<div class="m ${m.done ? "on" : ""}"><button class="tick" data-tick="${i}.${q}" aria-label="Q${q + 1} done">${m.done ? "✓" : ""}</button><input type="text" data-set="goals.list.${i}.ms.${q}.t" value="${esc(m.t)}" placeholder="Q${q + 1} milestone" aria-label="Q${q + 1} milestone"></div>`).join("")}</div>
+      <label class="f" style="margin-top:8px">Weekly habit or time block<input data-set="goals.list.${i}.habit" value="${esc(g.habit)}"></label>
+      <div class="row" style="margin-top:6px"><span class="sp"></span><button class="btn x sm" data-delgoal="${i}">Delete goal</button></div></div>`;
+  });
+  h += `</section><button class="btn pri" data-addgoal>Add goal</button>`;
+  h += `<section style="margin-top:28px"><h2>Progress by area</h2><div class="card"><div class="months">` + AREAS.filter(a => L.some(g => g.area === a)).map(a => {
+    const idx = L.map((g, i) => i).filter(i => L[i].area === a), pp = idx.map(i => st[i].p || 0), av = pp.reduce((x, y) => x + y, 0) / pp.length;
+    return `<div class="mrow"><div>${esc(a)}</div><div class="bar"><i style="width:${av * 100}%;background:var(--amber)"></i></div><div class="v">${pct(av)} · ${idx.length} goal${idx.length > 1 ? "s" : ""}</div></div>`; }).join("") + `</div></div></section>`;
+  h += `<section><h2>Quarterly review</h2><div class="cards">` + ["Q1","Q2","Q3","Q4"].map(q => { const r = S.goals.review[q] || {};
+    return `<div class="card"><h3>${q} ${{Q1: "(end of March)", Q2: "(end of June)", Q3: "(end of September)", Q4: "(end of December)"}[q]}</h3>
+      <label class="f">Biggest win<textarea rows="2" data-set="goals.review.${q}.win">${esc(r.win)}</textarea></label>
+      <label class="f">What got in the way<textarea rows="2" data-set="goals.review.${q}.block">${esc(r.block)}</textarea></label>
+      <label class="f">Change for next quarter<textarea rows="2" data-set="goals.review.${q}.change">${esc(r.change)}</textarea></label>
+      <label class="f">Score, 1 to 10<input type="number" min="1" max="10" data-num data-set="goals.review.${q}.score" value="${r.score ?? ""}"></label></div>`; }).join("") + `</div></section>`;
+  return h;
+}
+
+function vHabits(){
+  const H = S.habits.list;
+  if (!habitWeek) habitWeek = DAYS.find(d => d.iso === TODAY)?.mon || WEEKS[0];
+  const wi = WEEKS.indexOf(habitWeek), cur = S.habits.weeks[habitWeek] || [];
+  const elapsed = WEEKS.filter(w => w <= TODAY);
+  const hv = (w, j) => H[j].auto === "notes" ? (w <= TODAY ? notesInWeek(w) : null) : (S.habits.weeks[w] || [])[j];
+  const score = w => { if (!S.habits.weeks[w] && !notesInWeek(w)) return null; return H.reduce((s, h, j) => s + Math.min(1, (+hv(w, j) || 0) / (+h.target || 1)), 0) / (H.length || 1); };
+  const sc = elapsed.map(score).filter(x => x != null);
+  let h = `<section><div class="grid">${tileH("Habit score", sc.length ? pct(sc.reduce((a, b) => a + b, 0) / elapsed.length) : "–", "All habits, weeks so far", "#6b3fa0")}
+    ${tileH("This week", score(habitWeek) == null ? "–" : pct(score(habitWeek)), "Of weekly targets met", "#14213d")}
+    ${tileH("Habits", H.length, "Edit them below", "#3a506b")}${tileH("Weeks tracked", Object.keys(S.habits.weeks).length, "Out of " + WEEKS.length, "#1a8f87")}</div></section>
+    <section><div class="row"><button class="btn sm" data-hwk="-1" ${wi <= 0 ? "disabled" : ""}>‹</button><div class="sp" style="text-align:center"><h2 style="margin:0">Week of ${new Date(fromISO(habitWeek)).toLocaleDateString("en-GB", {day: "numeric", month: "short", year: "numeric", timeZone: "UTC"})}</h2><div class="muted">${isoWeek(fromISO(habitWeek))}</div></div><button class="btn sm" data-hwk="1" ${wi >= WEEKS.length - 1 ? "disabled" : ""}>›</button></div>
+    <div class="card hgrid" style="margin-top:12px">`;
+  H.forEach((x, j) => {
+    const cv = x.auto ? notesInWeek(habitWeek) : cur[j], c = +cv || 0, hit = c >= (+x.target || 1);
+    const hits = elapsed.filter(w => (+hv(w, j) || 0) >= (+x.target || 1)).length;
+    h += `<div><div class="hrow"><div><b>${esc(x.name)}</b><div class="muted">${esc(x.goal)} · target ${x.target}/week · hit rate ${elapsed.length ? pct(hits / elapsed.length) : "–"}</div></div>
+      <div class="step">${x.auto ? `<span class="muted" style="font-size:12px">from Notes</span>` : `<button data-hab="${j}" data-d="-1" aria-label="Less">−</button>`}<div class="c" style="background:${cv == null ? "var(--line)" : hit ? "var(--tealbg)" : "var(--coralbg)"};color:${hit ? "var(--teal)" : "var(--ink)"}">${cv == null ? "–" : c}</div>${x.auto ? "" : `<button data-hab="${j}" data-d="1" aria-label="More">+</button>`}</div></div>
+      <div class="strip">${WEEKS.map(w => { const v = hv(w, j); return `<i class="${v == null ? "" : +v >= (+x.target || 1) ? "h" : "m2"} ${w === habitWeek ? "now" : ""}" title="${w}"></i>`; }).join("")}</div></div>`;
+  });
+  h += `</div><p class="muted">Strip: every week from 30 Nov 2026 to Dec 2027. Purple means target hit.</p></section>
+    <details class="card"><summary>Edit habits</summary>${H.map((x, j) => `<div class="fields" style="grid-template-columns:minmax(0,2fr) minmax(0,2fr) 90px auto;margin-top:8px;align-items:end">
+      <label class="f">Habit<input data-set="habits.list.${j}.name" value="${esc(x.name)}"></label><label class="f">Supports<input data-set="habits.list.${j}.goal" value="${esc(x.goal)}"></label>
+      <label class="f">Per week<input type="number" min="1" data-num data-set="habits.list.${j}.target" value="${x.target}"></label><button class="btn x sm" data-delhab="${j}">Remove</button></div>`).join("")}
+      <button class="btn sm" style="margin-top:10px" data-addhab>Add habit</button></details>`;
+  return h;
+}
+
+function vSettings(){
+  const c = S.core;
+  let h = `<section><h2>Targets and working time</h2><div class="card fields" style="grid-template-columns:repeat(auto-fit,minmax(180px,1fr))">
+    <label class="f">Hours per working day<input type="number" step="0.25" data-num data-set="core.hrs" value="${c.hrs}"></label>
+    <label class="f">Utilization target (%)<input type="number" data-pct data-set="core.ut" value="${r2(c.ut * 100)}"></label>
+    <label class="f">Activity rate target (%)<input type="number" data-pct data-set="core.at" value="${r2(c.at * 100)}"></label></div></section>
+    <section><h2>Week template</h2><p class="muted">Hours per weekday on each number. Each day is scaled to your working hours. Keep general overhead at 0 for a 100% activity rate.</p><div class="card scroll"><table><thead><tr><th>Day</th>${CATS.map(x => `<th>${x.short}<br><span style="font-weight:400">${x.num}</span></th>`).join("")}<th>Util</th></tr></thead><tbody>` +
+    ["Mon","Tue","Wed","Thu","Fri"].map((d, i) => { const row = c.tmpl[i], s = row.reduce((a, b) => a + b, 0);
+      return `<tr><td>${d}</td>${row.map((v, k) => `<td><input style="width:72px;min-height:36px" type="number" step="0.25" min="0" data-num data-set="core.tmpl.${i}.${k}" value="${v}"></td>`).join("")}<td class="${s && row[0] / s < c.ut ? "low" : ""}">${s ? pct(row[0] / s) : "–"}</td></tr>`; }).join("") +
+    `</tbody></table></div></section>
+    <section><h2>How VTT counts the rates</h2><div class="card"><p><b>Utilization rate</b> = research project hours ÷ (research project hours + overhead project hours). Recorded hours only; absences are not included.</p>
+    <p><b>Project activity rate</b> counts research project work plus Project preparation (51400), Sales (51402), IPR (51403), Customer marketing (51406), and technology platform, special equipment and additional investment overhead numbers. General overhead is the only thing that lowers it.</p>
+    <p class="muted">Holidays used: 24 and 25 Dec 2026; 1 Jan, 6 Jan, 26 Mar, 29 Mar, 6 May, 25 Jun, 6 Dec, 24 Dec 2027. Leave placeholder: 5 to 30 Jul and 27 to 31 Dec 2027. Change any day's type in the Daily plan.</p></div></section>
+    ${!window.claude ? (() => { const g = ghCfg() || JSON.parse((() => { try { return localStorage.getItem("plan27.gh"); } catch (e) { return null; } })() || "{}") || {};
+      return `<section><h2>Sync across devices</h2><div class="card"><p class="muted">Your entries sync through a private GitHub repository that only you can read. Do this once on each device.</p>
+      <div class="fields" style="grid-template-columns:repeat(auto-fit,minmax(220px,1fr))"><label class="f">Data repository<input id="ghrepo" value="${esc(g.repo || "Minwuye/plan-2027-data")}" autocapitalize="off" spellcheck="false"></label>
+      <label class="f">GitHub token<input id="ghtoken" type="password" value="${esc(g.token || "")}" autocomplete="off" placeholder="github_pat_…"></label></div>
+      <div class="row" style="margin-top:10px"><button class="btn pri" data-ghsave>${ghCfg() ? "Save and sync now" : "Turn on sync"}</button>${ghCfg() ? `<button class="btn" data-ghoff>Turn off on this device</button>` : ""}</div>
+      <p class="muted" id="ghstate" style="margin-top:8px">${esc(ghMsg || (ghCfg() ? "Sync is on." : "Sync is off on this device."))}</p></div></section>`; })() : ""}
+    <section><h2>Your data</h2><div class="card"><p class="muted" id="st2">${mode === "db" ? "Saved privately to your claude.ai account. Only you can see these entries." : "Saved in this browser only."}</p>
+    ${true ? `<div class="row" style="margin-bottom:12px"><button class="btn" data-export>Download backup</button><label class="btn" style="display:inline-flex;align-items:center">Restore backup<input type="file" accept="application/json,.json" id="importfile" hidden></label><span class="muted" id="iostate"></span></div>` : ""}
+    ${confirmReset ? `<div class="confirm"><b>Erase all your hours, goals and habits and go back to the examples?</b><button class="btn" data-reset="yes" style="color:var(--coral)">Yes, erase</button><button class="btn" data-reset="no">Cancel</button></div>` : `<button class="btn" data-reset="ask">Reset everything</button>`}</div></section>`;
+  return h;
+}
+
+let noteDay = null, noteQ = "";
+function streaks(){
+  let cur = 0, best = 0, run = 0;
+  DAYS.forEach(d => { if (d.iso > TODAY) return; if (logged(d.iso)) { run++; best = Math.max(best, run); } else run = 0; });
+  for (let i = DAYS.findIndex(d => d.iso === TODAY) - (logged(TODAY) ? 0 : 1); i >= 0 && logged(DAYS[i].iso); i--) cur++;
+  return {cur, best};
+}
+function noteList(){
+  const q = noteQ.trim().toLowerCase();
+  const rows = allLogged().reverse().filter(d => { if (!q) return true; const n = note(d.iso); return (padText(padHtml(n)) + " " + (n.take || "") + " " + (n.src || "")).toLowerCase().includes(q); }).slice(0, q ? 60 : 10);
+  if (!rows.length) return `<p class="muted">${q ? "No notes match." : "No notes yet. Your first one will show here."}</p>`;
+  return rows.map(d => { const n = note(d.iso);
+    return `<button class="card" data-nday="${d.iso}" style="text-align:left;width:100%;cursor:pointer;font:inherit;color:inherit;display:block;margin-bottom:8px"><div class="row"><b>${new Date(d.t).toLocaleDateString("en-GB", {weekday: "short", day: "numeric", month: "short", year: "numeric", timeZone: "UTC"})}</b><span class="sp"></span>${n.take ? `<span class="pill p-amber">${esc(n.take)}</span>` : ""}</div><div class="muted" style="margin-top:4px">${esc(padText(padHtml(n)).trim().slice(0, 160))}</div></button>`; }).join("");
+}
+const TB = [["bold","B","Bold","font-weight:900"],["italic","I","Italic","font-style:italic"],["underline","U","Underline","text-decoration:underline"],
+  ["ul","• List","Bullet list",""],["ol","1. List","Numbered list",""],["h3","Heading","Heading",""],
+  ["hl:y","","Yellow highlight",""],["hl:g","","Green highlight",""],["hl:p","","Pink highlight",""],["hl:b","","Blue highlight",""],["unhl","No highlight","Remove highlight",""],["clear","Clear","Clear formatting",""]];
+function vNotes(){
+  if (!noteDay) noteDay = DAYS.some(d => d.iso === TODAY) ? TODAY : DAYS[0].iso;
+  const i = DAYS.findIndex(d => d.iso === noteDay), d = DAYS[i], n = note(noteDay) || {};
+  const st = streaks(), tot = allLogged().length, wk = nget("wk", d.mon) || {};
+  const reviews = WEEKS.filter(w => { const x = nget("wk", w); return x && WF.some(([k]) => String(x[k] || "").trim()); }).length;
+  const dateLong = new Date(d.t).toLocaleDateString("en-GB", {weekday: "long", day: "numeric", month: "long", year: "numeric", timeZone: "UTC"});
+  return `<section><div class="grid">${tileH("Days logged", tot, "Goal: one note every day", "#d99a00")}${tileH("Current streak", st.cur + (st.cur === 1 ? " day" : " days"), "Longest: " + st.best, "#1a8f87")}
+    ${tileH("This week", notesInWeek(d.mon) + " / 7", "Notes in the week shown", "#6b3fa0")}${tileH("Weekly reviews", reviews, "Done so far", "#14213d")}</div></section>
+    <section><div class="row"><button class="btn sm" data-nmove="-1" ${i <= 0 ? "disabled" : ""} aria-label="Previous day">‹</button>
+    <div class="sp row" style="justify-content:center"><input type="date" id="ndate" value="${noteDay}" min="${DAYS[0].iso}" max="${DAYS[DAYS.length - 1].iso}" style="width:auto"><button class="btn sm" data-nmove="today">Today</button></div>
+    <button class="btn sm" data-nmove="1" ${i >= DAYS.length - 1 ? "disabled" : ""} aria-label="Next day">›</button></div>
+    <div class="slide" style="margin-top:12px">
+      <div class="slidehead"><span class="pill p-amber">Day ${i + 1}</span><span class="sp"></span><span class="sdate">${dateLong}</span></div>
+      <input class="ghost takeaway" data-nset="d:${noteDay}:take" value="${esc(n.take)}" placeholder="Key takeaway in one line" aria-label="Key takeaway">
+      <div class="tb" role="toolbar" aria-label="Formatting">${TB.map(([c, l, t, st2]) => `<button type="button" data-cmd="${c}" title="${t}" aria-label="${t}" ${c.startsWith("hl:") ? `class="sw" style="background:${HLHEX[c.slice(3)]}"` : `style="${st2}"`}>${l}</button>`).join("")}</div>
+      <div id="pad" class="pad" contenteditable="true" role="textbox" aria-multiline="true" aria-label="Note for ${dateLong}" data-day="${noteDay}" data-ph="What did you learn today? Type, use • List for bullets (or start a line with - and a space), select text to bold or highlight it.">${padHtml(n)}</div>
+      <div class="slidefoot"><label class="f">Where it came from<input data-nset="d:${noteDay}:src" value="${esc(n.src)}" placeholder="Article, meeting, colleague, book…"></label>
+      <div class="muted" id="padstate" style="align-self:end">${logged(noteDay) ? "Saved for this day." : "Saves as you type."}</div></div>
+    </div></section>
+    <section><h2>Week review</h2><p class="muted">Week of ${new Date(fromISO(d.mon)).toLocaleDateString("en-GB", {day: "numeric", month: "short", timeZone: "UTC"})}. Fill it in on Sunday.</p>
+    <div class="card"><div class="two">${WF.map(([k, l]) => `<label class="f" style="font-size:14px;color:var(--ink)">${l}<textarea rows="3" data-nset="wk:${d.mon}:${k}">${esc(wk[k])}</textarea></label>`).join("")}</div></div></section>
+    <section><h2>Past notes</h2><input id="nsearch" type="search" placeholder="Search your notes" value="${esc(noteQ)}" style="margin-bottom:10px"><div id="noteList">${noteList()}</div></section>`;
+}
+function render(){
+  pendingRender = false;
+  const C = compute();
+  document.querySelectorAll("#tabs button").forEach(b => b.setAttribute("aria-current", b.dataset.tab === tab));
+  const y = scrollY, ae = document.activeElement, key = ae && view.contains(ae) && /INPUT|TEXTAREA|SELECT/.test(ae.tagName) ? (ae.dataset.set ? '[data-set="' + ae.dataset.set + '"]' : ae.id ? "#" + ae.id : null) : null;
+  let sel = null; try { sel = key && ae.selectionStart != null ? [ae.selectionStart, ae.selectionEnd] : null; } catch (x) {}
+  view.innerHTML = ({stats: vStats, plan: vPlan, projects: vProjects, goals: vGoals, habits: vHabits, notes: vNotes, settings: vSettings}[tab] || vStats)(C);
+  scrollTo(0, y);
+  if (key) { const el = view.querySelector(key); if (el) { el.focus({preventScroll: true}); try { if (sel) el.setSelectionRange(sel[0], sel[1]); } catch (x) {} } }
+}
+let laterT = null;
+function later(){ clearTimeout(laterT); laterT = setTimeout(() => { if (document.activeElement && document.activeElement.id === "pad") return; render(); }, 0); }
+
+/* ---------- events ---------- */
+function setPath(path, val){
+  const ks = path.split("."), part = ks[0];
+  let o = S;
+  for (let i = 0; i < ks.length - 1; i++) { const k = ks[i]; if (o[k] == null || typeof o[k] !== "object") o[k] = /^\d+$/.test(ks[i + 1]) && Array.isArray(o) ? [] : {}; o = o[k]; }
+  const last = ks[ks.length - 1];
+  if (val === undefined) delete o[last]; else o[last] = val;
+  return part;
+}
+document.getElementById("tabs").addEventListener("click", e => { const b = e.target.closest("button[data-tab]"); if (!b) return; tab = b.dataset.tab; try { localStorage.setItem("plan27.tab", tab); } catch (x) {} render(); scrollTo(0, 0); });
+view.addEventListener("change", e => {
+  const el = e.target;
+  if (el.dataset.nset) { const [kind, key, f] = el.dataset.nset.split(":"), o = nensure(kind, key); if (el.value.trim()) o[f] = el.value; else delete o[f]; ntidy(kind, key); save(MP(key)); later(); return; }
+  const p = el.dataset.set; if (!p) return;
+  let v = el.value;
+  if ("num" in el.dataset) v = v === "" ? undefined : +v;
+  if ("pct" in el.dataset) v = v === "" ? undefined : +v / 100;
+  if (p.startsWith("core.types.")) v = v === el.dataset.def ? undefined : v;
+  if (p.startsWith("goals.list.") && p.endsWith(".now") && v === undefined) v = null;
+  if (p.startsWith("actuals.d.")) { setPath(p, v); const iso = p.split(".")[2], a = S.actuals.d[iso]; if (a && a.p) Object.keys(a.p).forEach(k => a.p[k] == null && delete a.p[k]); if (a && !Object.keys(a.p || {}).length && a.a == null && a.o == null) delete S.actuals.d[iso]; save("actuals"); later(); return; }
+  save(setPath(p, v)); later();
+});
+let padT = null;
+function padSave(){ const pad = document.getElementById("pad"); if (!pad) return; const iso = pad.dataset.day, o = nensure("d", iso);
+  const h = clean(pad.innerHTML); if (padText(h).trim()) o.pad = h; else delete o.pad; ntidy("d", iso); save(MP(iso));
+  const ps = document.getElementById("padstate"); if (ps) ps.textContent = "Saving…"; }
+function padCmd(c){
+  const pad = document.getElementById("pad"); if (!pad) return;
+  if (!pad.contains(document.getSelection().anchorNode)) pad.focus();
+  try { document.execCommand("styleWithCSS", false, false); } catch (x) {}
+  if (c === "bold" || c === "italic" || c === "underline") document.execCommand(c);
+  else if (c === "ul") document.execCommand("insertUnorderedList");
+  else if (c === "ol") document.execCommand("insertOrderedList");
+  else if (c === "h3") { const b = document.getSelection().anchorNode, inH = b && (b.nodeType === 1 ? b : b.parentElement).closest("h3"); document.execCommand("formatBlock", false, inH ? "div" : "h3"); }
+  else if (c.startsWith("hl:")) { document.execCommand("styleWithCSS", false, true); document.execCommand("hiliteColor", false, HLHEX[c.slice(3)]); document.execCommand("styleWithCSS", false, false); }
+  else if (c === "unhl" || c === "clear") {
+    const sel = document.getSelection();
+    pad.querySelectorAll("mark, span[style]").forEach(m => { if (sel.containsNode(m, true)) m.replaceWith(...m.childNodes); });
+    let a = sel.anchorNode; a = a && (a.nodeType === 1 ? a : a.parentElement); const m = a && a.closest("mark, span[style]"); if (m && pad.contains(m)) m.replaceWith(...m.childNodes);
+    if (c === "clear") document.execCommand("removeFormat");
+  }
+  padSave();
+}
+view.addEventListener("pointerdown", e => { if (e.target.closest(".tb button")) e.preventDefault(); });
+view.addEventListener("keydown", e => {
+  if (e.target.id !== "pad" || e.key !== " ") return;
+  const sel = document.getSelection(), n = sel.anchorNode;
+  if (n && n.nodeType === 3 && sel.anchorOffset === 1 && /^[-*]/.test(n.textContent) && !n.previousSibling && !(n.parentElement && n.parentElement.closest("li"))) {
+    e.preventDefault(); document.execCommand("delete"); document.execCommand("insertUnorderedList"); padSave(); }
+});
+view.addEventListener("focusout", e => { if (e.target.id === "pad") { clearTimeout(padT); padSave(); later(); } });
+view.addEventListener("change", e => { if (e.target.id !== "importfile" || !e.target.files[0]) return; e.target.files[0].text().then(t => { const j = JSON.parse(t); if (!j || j.app !== "plan2027" || !j.data) throw 0;
+  PARTS.forEach(p => { if (j.data[p]) { S[p] = Object.assign(clone(DEF[p]), j.data[p]); save(p); } }); migrate(); render(); setStatus("Backup restored."); }).catch(() => { const s2 = document.getElementById("iostate"); if (s2) s2.textContent = "That file is not a backup of this plan."; }); });
+view.addEventListener("input", e => {
+  if (e.target.id === "pad") { clearTimeout(padT); padT = setTimeout(padSave, 400); return; } if (e.target.id === "nsearch") { noteQ = e.target.value; document.getElementById("noteList").innerHTML = noteList(); } });
+view.addEventListener("change", e => { if (e.target.id === "ndate" && e.target.value && DAYS.some(d => d.iso === e.target.value)) { noteDay = e.target.value; later(); } });
+view.addEventListener("focusout", () => setTimeout(() => { if (pendingRender && !view.contains(document.activeElement)) render(); }, 0));
+view.addEventListener("click", e => {
+  const b = e.target.closest("button"); if (!b) return; const d = b.dataset;
+  if (d.wk) { const i = WEEKS.indexOf(weekSel); weekSel = d.wk === "today" ? (DAYS.find(x => x.iso === TODAY)?.mon || WEEKS[0]) : WEEKS[Math.max(0, Math.min(WEEKS.length - 1, i + +d.wk))]; render(); return; }
+  if (d.hwk) { const i = WEEKS.indexOf(habitWeek); habitWeek = WEEKS[Math.max(0, Math.min(WEEKS.length - 1, i + +d.hwk))]; render(); return; }
+  if (d.asplan) { const C = compute(), o = C.plan[d.asplan], p = {}; o.proj.forEach((h, k) => { if (h > 0.001) p[k] = r2(h); });
+    S.actuals.d[d.asplan] = {p, a: r2(o.cats.slice(1, 6).reduce((x, y) => x + y, 0)), o: r2(o.cats[6])}; save("actuals"); render(); return; }
+  if ("addproj" in d) { S.core.projects.push({name: "New project", num: "", start: TODAY > "2026-11-30" ? TODAY : "2026-11-30", end: "2027-12-31", alloc: 0}); save("core"); render(); return; }
+  if (d.delproj) { const k = +d.delproj; S.core.projects.splice(k, 1);
+    Object.values(S.actuals.d).forEach(a => { if (!a.p) return; const n = {}; Object.keys(a.p).forEach(j => { if (+j < k) n[j] = a.p[j]; else if (+j > k) n[j - 1] = a.p[j]; }); a.p = n; });
+    save("core"); save("actuals"); render(); return; }
+  if (d.tick) { const [i, q] = d.tick.split(".").map(Number); S.goals.list[i].ms[q].done = !S.goals.list[i].ms[q].done; save("goals"); render(); return; }
+  if (d.delgoal) { S.goals.list.splice(+d.delgoal, 1); save("goals"); render(); return; }
+  if ("addgoal" in d) { S.goals.list.push(G(areaFilter !== "All" ? areaFilter : "Personal growth", "New goal", "", "Measure", 10, "Medium", ["", "", "", ""], "")); save("goals"); render(); return; }
+  if (d.nmove) { const i = DAYS.findIndex(x => x.iso === noteDay); noteDay = d.nmove === "today" ? (DAYS.some(x => x.iso === TODAY) ? TODAY : DAYS[0].iso) : DAYS[Math.max(0, Math.min(DAYS.length - 1, i + +d.nmove))].iso; render(); return; }
+  if (d.cmd) { padCmd(d.cmd); return; }
+  if (d.nday) { noteDay = d.nday; render(); scrollTo(0, 0); return; }
+  if (d.area) { areaFilter = d.area; render(); return; }
+  if (d.hab != null && d.d) { const w = S.habits.weeks[habitWeek] = (S.habits.weeks[habitWeek] || []).slice(); const j = +d.hab; w[j] = Math.max(0, (+w[j] || 0) + +d.d); for (let x = 0; x < S.habits.list.length; x++) if (w[x] == null) w[x] = 0; save("habits"); render(); return; }
+  if (d.delhab) { const j = +d.delhab; S.habits.list.splice(j, 1); Object.values(S.habits.weeks).forEach(w => w.splice(j, 1)); save("habits"); render(); return; }
+  if ("addhab" in d) { S.habits.list.push({name: "New habit", goal: "", target: 1}); save("habits"); render(); return; }
+  if ("ghsave" in d) { const repo = document.getElementById("ghrepo").value.trim().replace(/^https:\/\/github\.com\//, "").replace(/\/$/, ""), token = document.getElementById("ghtoken").value.trim();
+    if (!/^[\w.-]+\/[\w.-]+$/.test(repo) || !token) { setGh("Enter the repository as owner/name and paste your token."); return; }
+    try { localStorage.setItem("plan27.gh", JSON.stringify({repo, token})); } catch (e) {} render(); ghSync(); return; }
+  if ("ghoff" in d) { try { localStorage.removeItem("plan27.gh"); } catch (e) {} ghMsg = "Sync is off on this device. Your entries stay here."; render(); return; }
+  if ("export" in d) { const json = JSON.stringify({app: "plan2027", v: 1, data: S}), fn = "2027-plan-backup-" + TODAY + ".json";
+    if (window.claude) { window.claude.use("downloads").then(dl => { if (!dl) throw 0; return dl.save({filename: fn, data: json}); }).then(() => { const s2 = document.getElementById("iostate"); if (s2) s2.textContent = "Backup saved."; }).catch(() => { const s2 = document.getElementById("iostate"); if (s2) s2.textContent = "Download not available here."; }); return; }
+    const blob = new Blob([json], {type: "application/json"}); const a = document.createElement("a"); a.href = URL.createObjectURL(blob); a.download = "2027-plan-backup-" + TODAY + ".json"; document.body.append(a); a.click(); a.remove(); return; }
+  if (d.reset === "ask") { confirmReset = true; render(); return; }
+  if (d.reset === "no") { confirmReset = false; render(); return; }
+  if (d.reset === "yes") { confirmReset = false; S = clone(DEF); S.goals.addedNotes = S.habits.addedNotes = true; PARTS.forEach(save); render(); return; }
+});
+migrate();
+render();
+}
+</script>
+
+</body>
+</html>
